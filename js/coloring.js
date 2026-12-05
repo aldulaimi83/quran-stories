@@ -106,7 +106,75 @@
   document.getElementById('downloadBtn').addEventListener('click', function () { toPng(false, 'my-' + pageId + '-coloring.png'); });
   document.getElementById('blankBtn').addEventListener('click', function () { toPng(true, pageId + '-coloring-page.png'); });
 
+
+  // ---------- "Make a new picture": builds a new scene from ready-made pieces ----------
+  var GEN = window.COLORING_GEN;
+  function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var measure = null;
+  function fit(markup, box, align) {
+    if (!measure) {
+      measure = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      measure.setAttribute('viewBox', '0 0 600 600');
+      measure.style.cssText = 'position:absolute;left:-9999px;top:0;width:600px;height:600px;visibility:hidden';
+      measure.innerHTML = GEN.style;
+      document.body.appendChild(measure);
+    }
+    var g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.innerHTML = markup; measure.appendChild(g);
+    var bb = g.getBBox(); measure.removeChild(g);
+    var s = Math.min(box.w / bb.width, box.h / bb.height);
+    var x = box.x + (box.w - bb.width * s) / 2 - bb.x * s;
+    var y = (align === 'top' ? box.y : box.y + box.h - bb.height * s) - bb.y * s;
+    return '<g transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + s.toFixed(3) + ')">' + markup + '</g>';
+  }
+  function pickOne(r, arr) { return arr[Math.floor(r() * arr.length)]; }
+  function generate(seed) {
+    var r = rng(seed);
+    var mains = Object.keys(GEN.main), main = pickOne(r, mains);
+    var sea = GEN.mainGround[main] === 'sea';
+    var night = r() < 0.4;
+    var gy = 400 + Math.floor(r() * 40);
+    var out = '<rect class="r" x="2" y="2" width="596" height="596" rx="20"/>';
+    var leftSky = r() < 0.5;
+    if (night) {
+      out += fit(GEN.sky.moon, { x: leftSky ? 50 : 450, y: 40, w: 100, h: 100 }, 'top');
+      for (var i = 0; i < 5; i++) out += fit(GEN.sky.star, { x: 40 + r() * 520, y: 30 + r() * 220, w: 22 + r() * 20, h: 22 + r() * 20 }, 'top');
+    } else {
+      out += fit(GEN.sky.sun, { x: leftSky ? 40 : 440, y: 30, w: 130, h: 130 }, 'top');
+      out += fit(GEN.sky.cloud, { x: leftSky ? 260 + r() * 140 : 40 + r() * 140, y: 50 + r() * 60, w: 150, h: 70 }, 'top');
+      var birds = Math.floor(r() * 3);
+      for (var j = 0; j < birds; j++) out += fit(GEN.sky.bird, { x: 120 + r() * 340, y: 160 + r() * 90, w: 60, h: 20 }, 'top');
+    }
+    if (sea) {
+      var d = 'M0 ' + gy; for (var x = 0; x < 600; x += 100) d += ' Q' + (x + 25) + ' ' + (gy - 22) + ' ' + (x + 50) + ' ' + gy + ' T' + (x + 100) + ' ' + gy;
+      out += '<path class="r" d="' + d + ' V600 H0 Z"/>';
+    } else if (r() < 0.5) {
+      out += '<path class="r" d="M0 ' + gy + ' C120 ' + (gy - 40) + ' 240 ' + (gy + 10) + ' 330 ' + (gy - 15) + ' C430 ' + (gy - 40) + ' 520 ' + (gy - 10) + ' 600 ' + (gy - 20) + ' V600 H0 Z"/>';
+    } else {
+      out += '<path class="r" d="M0 ' + gy + ' C100 ' + (gy - 30) + ' 200 ' + (gy + 20) + ' 300 ' + gy + ' C400 ' + (gy - 30) + ' 500 ' + (gy + 20) + ' 600 ' + gy + ' V600 H0 Z"/><path class="l" d="M60 ' + (gy + 70) + ' q20 -8 40 0 M420 ' + (gy + 90) + ' q20 -8 40 0"/>';
+    }
+    if (!sea) {
+      var smalls = Object.keys(GEN.small).filter(function (k) { return k !== 'lantern' && k !== 'butterfly'; });
+      var leftItem = pickOne(r, smalls), rightItem = pickOne(r, smalls);
+      var tall = function (k) { return k === 'palm' || k === 'tree'; };
+      out += fit(GEN.small[leftItem], { x: 15, y: tall(leftItem) ? gy - 250 : gy - 40, w: tall(leftItem) ? 140 : 70, h: tall(leftItem) ? 290 : 110 });
+      out += fit(GEN.small[rightItem], { x: tall(rightItem) ? 450 : 500, y: tall(rightItem) ? gy - 250 : gy - 40, w: tall(rightItem) ? 140 : 70, h: tall(rightItem) ? 290 : 110 });
+      if (!night && r() < 0.6) out += fit(GEN.small.butterfly, { x: r() < 0.5 ? 60 : 480, y: 170 + r() * 40, w: 55, h: 45 }, 'top');
+      if (night && r() < 0.6) out += fit(GEN.small.lantern, { x: leftSky ? 470 : 80, y: 20, w: 60, h: 140 }, 'top');
+    }
+    var big = main === 'kabah' || main === 'masjid';
+    out += fit(GEN.main[main], sea ? { x: 110, y: gy - 230, w: 380, h: 300 } : { x: 140, y: gy - (big ? 220 : 230), w: 320, h: (big ? 290 : 290) });
+    var svgText = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">' + GEN.style + out + '</svg>';
+    var id = 'new-' + seed;
+    PAGES[id] = { title: 'My New Picture #' + (seed % 10000), story: '', svg: svgText };
+    open(id);
+  }
+  document.querySelectorAll('[data-generate]').forEach(function (b) {
+    b.addEventListener('click', function () { generate(Math.floor(Math.random() * 1e9)); });
+  });
+
   pick(current);
   var hash = location.hash.slice(1);
   if (hash && PAGES[hash]) open(hash, false);
+  else if (/^new-\d+$/.test(hash) && GEN) generate(parseInt(hash.slice(4), 10));
 })();

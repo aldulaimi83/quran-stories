@@ -245,6 +245,7 @@ def coloring_page():
   <section class="section no-print">
     <div class="section-head">
       <div><h2>🎨 Coloring pages</h2><p>Pick a picture. Color it here by tapping, or print it and use your crayons!</p></div>
+      <button class="btn coral" type="button" data-generate>✨ Make a new picture</button>
     </div>
     <div class="color-grid">
 {thumbs}
@@ -254,7 +255,7 @@ def coloring_page():
   <section class="section" id="studio" hidden>
     <div class="section-head no-print">
       <div><h2 id="studioTitle">Coloring</h2><p id="studioStory"></p></div>
-      <button class="btn small" type="button" id="backToGallery">← All pictures</button>
+      <div class="tool-row"><button class="btn small coral" type="button" data-generate>✨ New picture</button><button class="btn small" type="button" id="backToGallery">← All pictures</button></div>
     </div>
     <div class="studio">
       <div class="canvas-wrap" id="canvasWrap"></div>
@@ -279,8 +280,8 @@ def coloring_page():
   </section>
 </main>
 {footer()}
-<script>window.COLORING_PAGES = {data}; window.STORY_TITLES = {json.dumps(titles)};</script>
-<script src="js/coloring.js?v={VER}" defer></script>
+<script>window.COLORING_PAGES = {data}; window.STORY_TITLES = {json.dumps(titles)}; window.COLORING_GEN = {json.dumps(coloring.GENERATOR)};</script>
+<script src="js/coloring.js?v={VER}b" defer></script>
 __ANALYTICS__
 </body>
 </html>

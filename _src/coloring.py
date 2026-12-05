@@ -255,3 +255,194 @@ b += '<path class="r" d="M60 330 q24 -20 48 0 q-24 20 -48 0 Z"/><path class="r" 
 b += ''.join(f'<path class="r" d="M{x} {y} a14 14 0 0 1 28 0 Z"/>' for x, y in ((270, 520), (310, 430), (285, 330)))
 b += '<path class="l" d="M270 560 l8 -6 M320 500 l8 -6 M280 440 l8 -6 M318 380 l6 -5 M290 300 l6 -5 M312 250 l5 -4"/>'
 page('sea', 'The Path Through the Sea', 'musa', 'The sea split into two walls of water, from the story of Musa', b)
+
+
+# ---------------- Extra building blocks ----------------
+def ram(x, y, s=1.0):
+    """A cute ram standing with its feet at (x, y)."""
+    t = f'transform="translate({x} {y}) scale({s})"'
+    o = f'<g {t}>'
+    o += ''.join(f'<rect class="r" x="{lx}" y="-70" width="20" height="70" rx="8"/>' for lx in (-90, -55, 25, 60))
+    o += ''.join(f'<circle class="r" cx="{cx}" cy="{cy}" r="{r}"/>' for cx, cy, r in
+                 ((-80, -110, 38), (45, -110, 38), (-60, -78, 34), (-10, -75, 36), (35, -80, 34), (-40, -130, 40), (5, -128, 40)))
+    o += '<ellipse class="r" cx="-15" cy="-108" rx="55" ry="30"/>'
+    o += '<path class="r" d="M60 -150 C60 -185 125 -190 132 -150 C138 -120 120 -95 95 -95 C70 -95 60 -120 60 -150 Z"/>'
+    o += '<path class="r" d="M70 -165 C40 -195 15 -160 40 -140 C55 -128 72 -142 62 -154 C56 -160 48 -156 50 -150"/>'
+    o += '<path class="r" d="M122 -165 C150 -195 178 -160 152 -140 C138 -128 120 -142 130 -154 C136 -160 144 -156 142 -150"/>'
+    o += '<circle class="d" cx="85" cy="-140" r="5"/><circle class="d" cx="108" cy="-140" r="5"/><path class="l" d="M88 -115 q8 6 16 0"/>'
+    o += '</g>'
+    return o
+
+
+def lantern(x, y, s=1.0):
+    """A Ramadan lantern hanging from (x, y)."""
+    o = f'<g transform="translate({x} {y}) scale({s})">'
+    o += '<line class="l" x1="0" y1="0" x2="0" y2="40"/><circle class="r" cx="0" cy="48" r="10"/>'
+    o += '<path class="r" d="M-40 95 L0 58 L40 95 Z"/><rect class="r" x="-48" y="95" width="96" height="16" rx="4"/>'
+    o += '<path class="r" d="M-40 111 L40 111 L50 220 L-50 220 Z"/>'
+    o += '<path class="r" d="M-14 125 v60 a14 14 0 0 0 28 0 v-60 Z"/><path class="r" d="M-34 135 v40 h12 v-40 Z"/><path class="r" d="M22 135 v40 h12 v-40 Z"/>'
+    o += '<rect class="r" x="-58" y="220" width="116" height="18" rx="5"/><path class="r" d="M-40 238 L40 238 L20 262 L-20 262 Z"/>'
+    o += '</g>'
+    return o
+
+
+def butterfly(x, y, s=1.0):
+    o = f'<g transform="translate({x} {y}) scale({s})">'
+    o += '<path class="r" d="M0 0 C-40 -60 -90 -30 -60 10 C-90 40 -40 70 0 20 Z"/><path class="r" d="M0 0 C40 -60 90 -30 60 10 C90 40 40 70 0 20 Z"/>'
+    o += '<circle class="r" cx="-40" cy="-10" r="10"/><circle class="r" cx="40" cy="-10" r="10"/>'
+    o += '<ellipse class="r" cx="0" cy="10" rx="7" ry="28"/><path class="l" d="M-3 -16 q-10 -20 -18 -24 M3 -16 q10 -20 18 -24"/>'
+    o += '</g>'
+    return o
+
+
+def cat(x, y, s=1.0):
+    """A sitting cat with its base at (x, y)."""
+    o = f'<g transform="translate({x} {y}) scale({s})">'
+    o += '<path class="r" d="M40 -20 C90 -20 110 -70 80 -90 C70 -60 60 -45 35 -45 Z"/>'
+    o += '<path class="r" d="M-50 0 C-60 -70 -40 -120 0 -120 C40 -120 60 -70 50 0 Z"/>'
+    o += '<path class="r" d="M-45 -150 L-38 -195 L-12 -170 Z"/><path class="r" d="M45 -150 L38 -195 L12 -170 Z"/>'
+    o += '<ellipse class="r" cx="0" cy="-145" rx="50" ry="42"/>'
+    o += '<ellipse class="r" cx="-22" cy="0" rx="20" ry="11"/><ellipse class="r" cx="22" cy="0" rx="20" ry="11"/>'
+    o += '<circle class="d" cx="-18" cy="-150" r="6"/><circle class="d" cx="18" cy="-150" r="6"/><path class="l" d="M-8 -132 q8 8 16 0 M-60 -135 h30 M-58 -122 l28 -5 M60 -135 h-30 M58 -122 l-28 -5"/>'
+    o += '</g>'
+    return o
+
+
+def tree(x, base, s=1.0):
+    o = f'<g transform="translate({x} {base}) scale({s})">'
+    o += '<path class="r" d="M-18 0 L-14 -110 L14 -110 L18 0 Z"/>'
+    o += ''.join(f'<circle class="r" cx="{cx}" cy="{cy}" r="{r}"/>' for cx, cy, r in ((-45, -130, 42), (45, -130, 42), (0, -170, 50), (-20, -115, 35), (25, -112, 35)))
+    o += ''.join(f'<circle class="r" cx="{cx}" cy="{cy}" r="8"/>' for cx, cy in ((-40, -140), (30, -160), (50, -120), (-5, -190)))
+    o += '</g>'
+    return o
+
+
+def grapes(x, y, s=1.0):
+    o = f'<g transform="translate({x} {y}) scale({s})"><path class="l" d="M0 -20 q10 -20 25 -25"/><path class="r" d="M5 -25 q30 -25 50 -5 q-25 15 -50 5 Z"/>'
+    for row, n in enumerate((4, 3, 2, 1)):
+        for k in range(n):
+            o += f'<circle class="r" cx="{(k - (n - 1) / 2) * 22:.0f}" cy="{row * 20:.0f}" r="12"/>'
+    return o + '</g>'
+
+
+def hills(y=430):
+    return f'<path class="r" d="M0 {y} C120 {y - 40} 240 {y + 10} 330 {y - 15} C430 {y - 40} 520 {y - 10} 600 {y - 20} V600 H0 Z"/>'
+
+
+FRAME = '<rect class="r" x="2" y="2" width="596" height="596" rx="20"/>'
+
+# 13. Ibrahim's ram
+b = FRAME + sun(500, 95, 45) + cloud(70, 100, .9) + hills(420)
+b += tree(110, 470, .9) + ram(330, 520, 1.25) + flower(520, 520) + flower(470, 555, .7) + butterfly(200, 230, .6)
+page('ram', 'The Great Ram', 'ismail', 'The ram Allah sent, from the story of Ibrahim and Ismail', b)
+
+# 14. Ramadan lantern
+b = FRAME + crescent(470, 400, 60) + star(110, 90, 18) + star(250, 60, 12) + star(560, 260, 12) + star(80, 300, 12)
+b += '<path class="l" d="M0 30 Q150 90 300 40 Q450 -10 600 50"/>'
+b += lantern(170, 62, 1.05) + lantern(330, 47, 1.3) + lantern(470, 34, .9)
+b += '<path class="r" d="M0 520 C150 500 450 500 600 520 V600 H0 Z"/>'
+page('lantern', 'Ramadan Lanterns', 'hijrah', 'Lanterns and a crescent moon for Ramadan', b)
+
+# 15. The Quran on its stand
+b = FRAME + '<path class="r" d="M60 520 L540 520 L560 600 L40 600 Z"/>'
+b += '<path class="r" d="M150 500 L450 300 L470 320 L175 520 Z"/><path class="r" d="M450 500 L150 300 L130 320 L425 520 Z"/>'
+b += '<path class="r" d="M120 300 C180 250 270 260 300 290 C330 260 420 250 480 300 L470 330 C420 290 340 295 300 320 C260 295 180 290 130 330 Z"/>'
+b += '<path class="r" d="M140 290 C190 220 270 225 300 260 L300 300 C270 270 200 265 145 305 Z"/><path class="r" d="M460 290 C410 220 330 225 300 260 L300 300 C330 270 400 265 455 305 Z"/>'
+b += '<path class="l" d="M175 262 q40 -18 90 4 M180 278 q40 -16 85 4 M335 266 q50 -22 90 -4 M335 282 q45 -18 85 -2"/>'
+b += star(300, 130, 40) + flower(80, 140, .9) + flower(520, 150, .9) + '<path class="l" d="M60 420 q30 -30 60 0 M480 420 q30 -30 60 0"/>'
+page('quran', 'The Quran on its Stand', 'luqman', 'An open Mushaf resting on a wooden stand', b)
+
+# 16. Dawud: mountains and birds praising Allah
+b = FRAME + sun(300, 110, 50)
+b += '<path class="r" d="M0 450 L130 220 L260 450 Z"/><path class="r" d="M180 450 L330 190 L480 450 Z"/><path class="r" d="M380 450 L500 250 L600 380 V450 Z"/>'
+b += '<path class="r" d="M130 220 L160 272 L140 265 L130 280 L118 266 L100 272 Z"/><path class="r" d="M330 190 L366 252 L345 244 L330 262 L314 245 L294 252 Z"/>'
+b += hills(470)
+for x, y, s in ((90, 150, 1), (180, 110, .8), (420, 140, 1), (500, 190, .8), (380, 80, .7)):
+    b += f'<path class="r" d="M{x} {y} q{20 * s} {-20 * s} {40 * s} 0 q{20 * s} {-20 * s} {40 * s} 0 q{-20 * s} {12 * s} {-40 * s} {6 * s} q{-20 * s} {-6 * s} {-40 * s} {-6 * s} Z"/>'
+b += flower(80, 540, .8) + flower(520, 545, .8)
+page('mountains', 'Mountains and Birds', 'dawud', 'The mountains and birds that glorified Allah with Dawud', b)
+
+# 17. The two gardens
+b = FRAME + sun(520, 90, 40) + cloud(60, 90, .8)
+b += '<path class="r" d="M0 380 H600 V600 H0 Z"/><path class="r" d="M250 600 C270 520 330 470 300 380 L330 380 C360 470 300 520 320 600 Z"/>'
+b += '<path class="l" d="M40 300 H230 M370 300 H560"/>'
+for x in (60, 130, 200, 400, 470, 540):
+    b += f'<rect class="r" x="{x - 8}" y="300" width="16" height="110"/>' + grapes(x, 320, .8)
+p1, _ = palm(30, 380, 180, .6)
+p2, _ = palm(575, 380, 180, .6)
+b += p1 + p2 + flower(150, 520, .8) + flower(450, 540, .8)
+page('gardens', 'The Two Gardens', 'two-gardens', 'Grapevines, palm trees and a river through the middle', b)
+
+# 18. Ayub's cool spring
+b = FRAME + sun(100, 95, 45) + cloud(380, 80, .9) + hills(380)
+b += '<path class="r" d="M150 470 C150 400 230 360 300 360 C370 360 450 400 450 470 Z"/>'
+b += '<path class="r" d="M280 470 C285 430 290 400 300 380 C310 400 315 430 320 470 Z"/>'
+b += '<path class="l" d="M300 380 q-40 -60 -80 -40 M300 380 q0 -70 0 -90 M300 380 q40 -60 80 -40"/>'
+b += ''.join(f'<circle class="r" cx="{x}" cy="{y}" r="10"/>' for x, y in ((215, 330), (300, 280), (385, 330), (250, 300), (350, 300)))
+b += '<path class="r" d="M60 600 C120 520 220 480 300 470 C380 480 480 520 540 600 Z"/>'
+b += '<path class="l" d="M200 540 q20 -8 40 0 M330 560 q20 -8 40 0 M260 590 q20 -8 40 0"/>'
+b += flower(80, 470, .8) + flower(520, 460, .8) + butterfly(470, 240, .5)
+page('spring', 'Ayub\'s Cool Spring', 'ayub', 'The spring of cool water Allah gave to Ayub', b)
+
+# 19. The Prophet's Masjid in Madinah
+b = FRAME + sun(90, 90, 40) + cloud(380, 70, .8) + '<path class="r" d="M0 500 H600 V600 H0 Z"/>'
+b += '<rect class="r" x="60" y="330" width="480" height="170"/>'
+b += ''.join(f'<path class="r" d="M{x} 500 v-80 a28 28 0 0 1 56 0 v80 Z"/>' for x in (90, 170, 330, 410))
+b += '<rect class="r" x="250" y="250" width="100" height="80"/><path class="r" d="M240 252 C240 170 360 170 360 252 Z"/><rect class="r" x="294" y="160" width="12" height="28"/>' + crescent(300, 146, 13)
+b += '<rect class="r" x="470" y="140" width="40" height="190"/><rect class="r" x="462" y="200" width="56" height="16" rx="5"/><path class="r" d="M470 140 L490 95 L510 140 Z"/>' + crescent(490, 80, 10)
+b += '<path class="r" d="M260 500 v-70 a40 40 0 0 1 80 0 v70 Z"/>'
+p1, _ = palm(30, 520, 170, .6)
+b += p1
+page('madinah', 'The Prophet\'s Masjid', 'hijrah', 'The masjid of Prophet Muhammad ﷺ in Madinah, with its green dome', b)
+
+# 20. Prayer mat
+b = FRAME + '<path class="r" d="M140 40 H460 V560 H140 Z"/><path class="r" d="M165 65 H435 V535 H165 Z"/>'
+b += '<path class="r" d="M200 300 V180 C200 120 300 90 300 90 C300 90 400 120 400 180 V300 Z"/>'
+b += '<path class="r" d="M235 300 V200 C235 160 300 135 300 135 C300 135 365 160 365 200 V300 Z"/>' + crescent(300, 205, 22)
+b += ''.join(f'<rect class="r" x="{x}" y="330" width="36" height="36" transform="rotate(45 {x + 18} 348)"/>' for x in (196, 282, 368))
+b += '<path class="r" d="M165 400 H435 V440 H165 Z"/><path class="l" d="M175 420 q12 -12 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>'
+b += ''.join(f'<circle class="r" cx="{x}" cy="490" r="14"/>' for x in (210, 255, 300, 345, 390))
+b += ''.join(f'<line class="l" x1="{x}" y1="560" x2="{x}" y2="585"/><line class="l" x1="{x}" y1="40" x2="{x}" y2="15"/>' for x in range(160, 460, 30))
+page('mat', 'My Prayer Mat', 'hijrah', 'A prayer mat with a mihrab arch, ready for salah', b)
+
+
+# ---------------- Pieces for the "Make a new picture" button ----------------
+def _slice(page_id, start, end=None):
+    s = next(p['svg'] for p in PAGES if p['id'] == page_id)
+    i = s.index(start)
+    j = s.index(end, i) if end else s.index('</svg>')
+    return s[i:j]
+
+
+def _palm_with_dates():
+    p, top = palm(100, 300, 220, .9)
+    return p + ''.join(f'<circle class="r" cx="{top[0] + dx:.0f}" cy="{top[1] + dy:.0f}" r="9"/>' for dx, dy in ((-12, 16), (6, 20), (18, 10)))
+
+
+MAIN = {  # big subjects; 'sea' means it needs water under it
+    'camel': (_slice('camel', '<rect class="r" x="255" y="395"'), 'land'),
+    'elephant': (_slice('elephant', '<rect class="r" x="150" y="400"', '<path class="r" d="M90 120'), 'land'),
+    'ram': (ram(0, 0), 'land'),
+    'ant': (_slice('ant', '<line class="l" x1="185" y1="445"', '<ellipse class="r" cx="480" cy="530"'), 'land'),
+    'hoopoe': (_slice('hoopoe', '<path class="r" d="M190 330 C200 290', '<g') if False else _slice('hoopoe', '<path class="r" d="M190 330 C200 290'), 'land'),
+    'cat': (cat(0, 0), 'land'),
+    'dog': (_slice('cave', '<path class="r" d="M260 500 C255 430', '<path class="r" d="M40 600'), 'land'),
+    'masjid': (_slice('masjid', '<rect class="r" x="95" y="200"', '<rect class="r" x="28'), 'land'),
+    'kabah': (_slice('kabah', '<path class="r" d="M170 230 L360 230'), 'land'),
+    'ark': (_slice('ark', '<path class="r" d="M95 372', '<path class="r" d="M0 500'), 'sea'),
+    'whale': (_slice('fish', '<path class="r" d="M100 370 C100 260', '<path class="r" d="M60 520'), 'sea'),
+}
+SMALL = {
+    'palm': _palm_with_dates(),
+    'tree': tree(0, 0),
+    'flower': flower(0, 0) + '<line class="l" x1="0" y1="16" x2="0" y2="70"/>',
+    'butterfly': butterfly(0, 0),
+    'lantern': lantern(0, 0),
+    'grapes': grapes(0, 0),
+}
+SKY = {
+    'sun': sun(0, 0, 45), 'cloud': cloud(0, 0), 'moon': crescent(0, 0, 45), 'star': star(0, 0, 18),
+    'bird': '<path class="r" d="M0 0 q20 -20 40 0 q20 -20 40 0 q-20 12 -40 6 q-20 -6 -40 -6 Z"/>',
+}
+GENERATOR = {'style': STYLE, 'main': {k: v[0] for k, v in MAIN.items()}, 'mainGround': {k: v[1] for k, v in MAIN.items()},
+             'small': SMALL, 'sky': SKY}
