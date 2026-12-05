@@ -23,9 +23,23 @@
     shuayb: { sound: 'spring', label: 'Honest Trade' },
     luqman: { sound: 'serene', label: 'Wise Advice' },
     dhulqarnayn: { sound: 'cave', label: 'A Just Journey' },
+    zakariya: { sound: 'night', label: 'A Quiet Du\'a' },
+    khidr: { sound: 'waves', label: 'Where the Two Seas Meet' },
+    elephant: { sound: 'desert', label: 'The Year of the Elephant' },
+    garden: { sound: 'birds', label: 'The Garden' },
+    'two-gardens': { sound: 'spring', label: 'Two Gardens' },
+    'hundred-years': { sound: 'wind', label: 'One Hundred Years' },
+    hijrah: { sound: 'night', label: 'The Journey to Madinah' },
   };
 
   const BILINGUAL_STORIES = {
+    zakariya: {"titleEn": "Prophet Zakariya & Baby Yahya", "titleAr": "قصة النبي زكريا ويحيى", "summaryEn": "Zakariya made a quiet du'a in his old age, and Allah gave him a son, Prophet Yahya.", "storyAr": ["كان زكريا عليه السلام نبيا كبيرا في السن، وكان يرعى مريم في المحراب.", "دعا ربه دعاء خفيا أن يرزقه ولدا صالحا، مع أنه كان شيخا كبيرا وامرأته لا تلد.", "فبشره الله بغلام اسمه يحيى، وجعل يحيى نبيا رحيما بارا بوالديه."], "lessonAr": "نتعلم ألا نيأس من الدعاء، وأن الله قريب يسمع من يناديه."},
+    khidr: {"titleEn": "Prophet Musa & Al-Khidr", "titleAr": "قصة موسى والخضر", "summaryEn": "Musa travelled to learn from Al-Khidr and saw that Allah's wisdom is greater than what we see.", "storyAr": ["خرج موسى عليه السلام في رحلة ليتعلم من عبد صالح آتاه الله علما، وهو الخضر.", "خرق الخضر السفينة، وأقام الجدار، فتعجب موسى ولم يصبر على السؤال.", "ثم أخبره الخضر أن السفينة كانت لمساكين، وأن الجدار كان فوق كنز ليتيمين، وأن ذلك كله رحمة من الله."], "lessonAr": "نتعلم طلب العلم بأدب، وأن لله حكمة في كل ما يقدّر."},
+    elephant: {"titleEn": "The Army of the Elephant", "titleAr": "قصة أصحاب الفيل", "summaryEn": "Abraha marched with an elephant to destroy the Ka'bah, and Allah sent flocks of birds to protect His House.", "storyAr": ["أراد أبرهة أن يهدم الكعبة، فجاء بجيش عظيم معه فيل كبير.", "برك الفيل ولم يتقدم نحو الكعبة، ثم أرسل الله طيرا أبابيل.", "رمت الطير الجيش بحجارة من سجيل، فحفظ الله بيته، وولد النبي ﷺ في ذلك العام."], "lessonAr": "نتعلم أن الله يحمي بيته، وأن قوة الله فوق كل قوة."},
+    garden: {"titleEn": "The Owners of the Garden", "titleAr": "قصة أصحاب الجنة", "summaryEn": "Brothers planned not to share their harvest with the poor, lost their garden, and then repented to Allah.", "storyAr": ["كان لإخوة بستان جميل، فاتفقوا أن يقطفوا ثماره في الصباح الباكر حتى لا يأتيهم مسكين.", "فطاف على البستان أمر من الله وهم نائمون، فأصبح محترقا.", "فلما رأوه عرفوا خطأهم، وقالوا: سبحان ربنا إنا كنا ظالمين، ورجوا من الله خيرا منه."], "lessonAr": "نتعلم أن الصدقة بركة، وأن نقول إن شاء الله، وأن نتوب إذا أخطأنا."},
+    'two-gardens': {"titleEn": "The Man with Two Gardens", "titleAr": "قصة صاحب الجنتين", "summaryEn": "A rich man forgot to thank Allah for his two gardens, and his faithful friend reminded him to say Ma sha Allah.", "storyAr": ["أعطى الله رجلا جنتين من أعناب ونخيل يجري بينهما نهر.", "فتكبر على صاحبه، فنصحه صاحبه أن يقول: ما شاء الله لا قوة إلا بالله.", "فأُحيط بثمره، فندم وتمنى أنه لم يشرك بربه أحدا."], "lessonAr": "نتعلم أن نشكر الله على النعم، وأن الباقيات الصالحات خير من المال."},
+    'hundred-years': {"titleEn": "The Man Who Slept 100 Years", "titleAr": "قصة الذي مر على قرية", "summaryEn": "A man wondered how Allah revives the dead; Allah made him die for 100 years and showed him his donkey brought back to life.", "storyAr": ["مر رجل على قرية خاوية فقال: كيف يحيي الله هذه بعد موتها؟", "فأماته الله مئة عام ثم بعثه، وكان طعامه وشرابه لم يتغير.", "ثم رأى حماره يعود إلى الحياة أمام عينيه، فقال: أعلم أن الله على كل شيء قدير."], "lessonAr": "نتعلم أن الله قادر على كل شيء، وأنه يحيي الموتى."},
+    hijrah: {"titleEn": "The Hijrah: Allah Is With Us", "titleAr": "قصة الهجرة: إن الله معنا", "summaryEn": "Prophet Muhammad ﷺ and Abu Bakr hid in the cave of Thawr on the way to Madinah, trusting that Allah was with them.", "storyAr": ["هاجر النبي ﷺ مع صاحبه أبي بكر من مكة إلى المدينة.", "اختبآ في غار ثور، ووصل المشركون إلى باب الغار.", "فقال النبي ﷺ لصاحبه: لا تحزن إن الله معنا، فحفظهما الله ووصلا إلى المدينة."], "lessonAr": "نتعلم التوكل على الله، وأن الله مع عباده المؤمنين."},
     adam: {
       titleEn: 'Prophet Adam',
       titleAr: 'قصة النبي آدم',
@@ -53,7 +67,7 @@
       titleAr: 'قصة النبي إبراهيم',
       summaryEn: 'Ibrahim stood for truth, trusted Allah, and Allah made the fire cool and safe for him.',
       storyAr: [
-        'كان إبراهيم عليه السلام يبحث عن الحق، فعرف أن الله وحده هو الخالق المستحق للعبادة.',
+        'دعا إبراهيم عليه السلام قومه إلى الحق، وبيّن لهم أن الله وحده هو الخالق المستحق للعبادة.',
         'حطم الأصنام ليعلم قومه أنها لا تنفع ولا تضر، فغضبوا وألقوه في النار.',
         'قال الله للنار: كوني بردا وسلاما على إبراهيم، فنجاه الله بقدرته.'
       ],
@@ -208,7 +222,7 @@
       summaryEn: 'Luqman gave his son gentle advice about worship, manners, and humility.',
       storyAr: [
         'كان لقمان رجلا حكيما آتاه الله فهما ونورا في الكلام.',
-        'نصح ابنه أن يعبد الله وحده، وأن يحسن إلى والديه، وأن يقيم الصلاة.',
+        'نصح ابنه أن يعبد الله وحده وأن يقيم الصلاة، وذكّرنا الله في وسط وصاياه بالإحسان إلى الوالدين.',
         'علمه ألا يتكبر على الناس، وأن يكون صوته هادئا وكلامه طيبا.'
       ],
       lessonAr: 'نتعلم الحكمة وبر الوالدين والتواضع.'
@@ -231,6 +245,7 @@
   const RATE_STORAGE_KEY = 'quran_stories_rate';
   const LANGUAGE_STORAGE_KEY = 'quran_stories_language';
   const STORY_KEY = (window.location.pathname.split('/').pop() || '').replace('.html', '');
+  if (!STORY_CONFIG[STORY_KEY]) STORY_CONFIG[STORY_KEY] = { sound: 'serene', label: 'Story time' };
   if (!Object.prototype.hasOwnProperty.call(STORY_CONFIG, STORY_KEY)) return;
 
   const synth = window.speechSynthesis;
@@ -953,7 +968,6 @@
   function init() {
     enhanceStoryPage();
     buildNarratorBar();
-    buildStoryBrandCard();
     buildLanguageSwitcher();
     buildBilingualStoryCard();
     setupReveal();

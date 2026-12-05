@@ -1,0 +1,1914 @@
+[
+ {
+  "slug": "adam",
+  "title": "Prophet Adam",
+  "tagline": "The First Human — Father of All People",
+  "emoji": "🌿",
+  "grad": "linear-gradient(135deg, #1a6b3a, #2ecc71)",
+  "desc": "Read the story of Prophet Adam in a simple, beautiful Quran story format for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌍 In the Beginning",
+    "p": [
+     "Long, long ago, before any people lived on Earth, Allah decided to create something wonderful: a human being!",
+     "Allah told the angels, <em>\"I am going to place a vicegerent (a caretaker) on Earth.\"</em> The angels were curious. They asked, \"Will You place on it someone who will cause trouble and shed blood, while we praise and glorify You?\"",
+     "Allah replied, <em>\"I know what you do not know.\"</em> And so, Allah created the very first man — <strong>Adam</strong> — from clay and soil of the Earth."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً",
+    "en": "\"And when your Lord said to the angels, 'I am going to place a vicegerent on Earth...'\"",
+    "ref": "Surah Al-Baqarah (2:30)"
+   },
+   {
+    "type": "section",
+    "h": "✨ The Special Gift — Knowledge!",
+    "p": [
+     "Allah shaped Adam from clay and breathed life into him. Adam opened his eyes and saw the beautiful world around him. Then Allah gave Adam something truly special: <strong>the gift of knowledge and language</strong>.",
+     "Allah taught Adam the names of everything — every animal, every plant, every thing in creation. When Allah asked the angels to name these things, they couldn't! They said, \"Glory be to You! We only know what You have taught us.\"",
+     "But Adam knew them all. This showed that humans were given a very special gift — the ability to learn, think, and understand. Allah then told the angels to bow down to Adam as a sign of respect for this great honour.",
+     "All the angels bowed — except one. <strong>Iblis (Shaytan)</strong> was proud and refused. He said, \"I am better than him! You made me from fire and him from clay.\" This pride made Iblis an enemy of human beings forever."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا",
+    "en": "\"And He taught Adam the names of all things...\"",
+    "ref": "Surah Al-Baqarah (2:31)"
+   },
+   {
+    "type": "section",
+    "h": "💚 Hawwa — A Companion for Adam",
+    "p": [
+     "Adam lived in Jannah (Paradise) — a perfect, beautiful garden with everything he needed. But Allah knew Adam needed a companion, so He created <strong>Hawwa (Eve)</strong>, the first woman, to be Adam's wife.",
+     "Together, Adam and Hawwa lived happily in Jannah. They could eat from any tree they wished. But Allah warned them about one tree: <em>\"Do not go near this tree, or you will be of the wrongdoers.\"</em>",
+     "Shaytan, who was jealous, whispered to them again and again. He tricked them into eating from the forbidden tree, promising it would give them eternal life. They made a mistake and ate from it.",
+     "Immediately, they felt sadness and regret. They called out to Allah: <em>\"Our Lord! We have wronged ourselves. If You do not forgive us and have mercy on us, we will be among the losers.\"</em> Allah is the Most Merciful — He forgave them and guided them. Then He sent them to Earth to live, to be tested, and to return to Him one day."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+    "en": "\"Our Lord! We have wronged ourselves. If You do not forgive us and have mercy on us, we will surely be among the losers.\"",
+    "ref": "Surah Al-A'raf (7:23)"
+   },
+   {
+    "type": "section",
+    "h": "🌱 Life on Earth",
+    "p": [
+     "Adam and Hawwa came down to Earth. It was a big new world, different from the perfect garden of Jannah. But they were not alone: Allah guided them and sent them guidance, so they would know how to worship Him and live well.",
+     "Adam became the first prophet on Earth — the very first human to worship Allah and call others to goodness. He and Hawwa had many children, and from them came all the people of the world — including you and me!",
+     "This is why we call Adam <strong>\"the Father of Humanity\"</strong>. Every single person alive today goes back to him. Isn't that amazing?"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "💡",
+    "t": "<strong>Knowledge is a gift from Allah.</strong> Adam was honoured because of his knowledge. We should always seek to learn!"
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>When we make mistakes, we say sorry to Allah.</strong> Adam made a mistake but turned to Allah in repentance, and Allah forgave him."
+   },
+   {
+    "icon": "😈",
+    "t": "<strong>Beware of pride.</strong> Iblis refused to obey Allah because of arrogance. Pride is very dangerous!"
+   },
+   {
+    "icon": "💚",
+    "t": "<strong>Allah is the Most Forgiving.</strong> No matter what we do wrong, if we are truly sorry, Allah always forgives us."
+   }
+  ],
+  "card": "The very first human being, created by Allah from clay and honoured with knowledge."
+ },
+ {
+  "slug": "nuh",
+  "title": "Prophet Nuh &amp; The Great Ark",
+  "tagline": "The Messenger Who Never Gave Up",
+  "emoji": "🚢",
+  "grad": "linear-gradient(135deg, #1a5276, #3498db)",
+  "desc": "Read the story of Prophet Nuh and the Ark in a kid-friendly Quran stories format.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "📣 A Prophet Among His People",
+    "p": [
+     "Many years after Prophet Adam, people slowly forgot about Allah. They started worshipping statues and idols made of wood and stone. They named their idols things like Wadd, Suwa, and Yaghuth. Allah saw this and sent a prophet to guide them — <strong>Prophet Nuh (Noah)</strong>.",
+     "Nuh was a kind, patient, and very wise man. Allah asked him to call his people back to worshipping only Allah, the One True God. So Nuh began preaching, day and night, for years and years.",
+     "He said: <em>\"O my people! Worship Allah alone. There is no god worthy of worship except Him!\"</em>"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنَّا أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ أَنْ أَنذِرْ قَوْمَكَ مِن قَبْلِ أَن يَأْتِيَهُمْ عَذَابٌ أَلِيمٌ",
+    "en": "\"Indeed, We sent Noah to his people, [saying]: 'Warn your people before there comes to them a painful punishment.'\"",
+    "ref": "Surah Nuh (71:1)"
+   },
+   {
+    "type": "section",
+    "h": "😔 950 Years of Calling",
+    "p": [
+     "Can you imagine preaching for <strong>950 years</strong>? That's how long Nuh tried to guide his people! He called them in public, in private, during the day and at night. He used every way he could think of to help them understand.",
+     "But most people laughed at him. The powerful chiefs and rich people said, \"You are nothing but a human like us! Only the poor and weak follow you. We think you are a liar!\"",
+     "They would put their fingers in their ears so they wouldn't have to hear him. They covered their faces with their clothes and walked away. But Nuh never gave up. He kept calling them, with patience and hope, trusting in Allah.",
+     "In the end, only a small number of believers followed Nuh. Allah told him: <em>\"No more of your people will believe except those who have already believed.\"</em>"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🪵 Build the Ark!",
+    "p": [
+     "Allah then gave Nuh an extraordinary command: <strong>\"Build an ark (a giant boat)!\"</strong> Nuh obeyed immediately and began building it — even though they lived far from the sea and there was no flood in sight!",
+     "The people who passed by laughed and mocked him. \"Why are you building a boat in the middle of the land? Has Nuh gone crazy?\" they teased. But Nuh simply replied: <em>\"If you mock us now, we will mock you one day just as you mock us.\"</em>",
+     "Nuh kept building, following every instruction Allah gave him. He worked hard with his small group of believers, cutting wood and hammering planks together to make a huge, strong vessel."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا",
+    "en": "\"And construct the ship under Our observation and Our inspiration...\"",
+    "ref": "Surah Hud (11:37)"
+   },
+   {
+    "type": "section",
+    "h": "🌊 Two by Two — The Animals Board!",
+    "p": [
+     "When the ark was ready, Allah sent the command: <em>\"Load onto it a pair of every kind (male and female), and your family, except those of them whom the word has already gone against, and those who have believed.\"</em> (Hud 11:40)",
+     "Imagine the scene: animals of every kind, two by two, and birds of every colour, all making their way onto Nuh's great ark! Nuh guided them aboard along with the believers. Sadly, one of Nuh's own sons refused to come. Nuh called to him, <em>\"O my son, come aboard with us!\"</em> But the son said he would climb a mountain to be safe. The waves came between them, and he was not saved. Being related to a prophet is not enough; each person must choose to believe.",
+     "Then the gates of the sky opened with pouring rain, and Allah made springs burst out of the ground. The water rose higher and higher, with waves like mountains!",
+     "The ark sailed safely on the giant waves. Inside, Nuh and the believers were safe, because Allah was protecting them."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "⛰️ Land at Last!",
+    "p": [
+     "After a long time, Allah commanded the sky to stop raining and the ground to swallow the water. Slowly, slowly, the flood went down. The ark came to rest on top of a mountain called <strong>Al-Judi</strong>.",
+     "The ark came to rest, and the believers were safe. Nuh had trusted Allah through 950 years of calling and through the great flood, and Allah kept His promise.",
+     "Nuh and all the believers stepped off the ark onto the clean, washed Earth. Allah blessed them and said: <em>\"O Nuh, descend with peace from Us and blessings upon you and upon nations from those with you.\"</em>",
+     "Allah made Nuh's descendants the ones who remained on Earth (As-Saffat 37:77). That is why some scholars call Nuh the <strong>\"second father of humanity\"</strong>."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "قِيلَ يَا نُوحُ اهْبِطْ بِسَلَامٍ مِّنَّا وَبَرَكَاتٍ عَلَيْكَ",
+    "en": "\"It was said: 'O Noah, descend with peace from Us and blessings upon you...'\"",
+    "ref": "Surah Hud (11:48)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "💪",
+    "t": "<strong>Never give up.</strong> Nuh preached for 950 years without losing hope. We should never stop doing what is right, even if people laugh at us."
+   },
+   {
+    "icon": "🙏",
+    "t": "<strong>Obey Allah even when it seems strange.</strong> Nuh built a boat on dry land because Allah told him to. Trust always comes before understanding."
+   },
+   {
+    "icon": "😂",
+    "t": "<strong>Don't mock people who do good.</strong> Those who laughed at Nuh were the ones who were lost in the end."
+   },
+   {
+    "icon": "⛰️",
+    "t": "<strong>After hardship comes relief.</strong> The flood ended, the ark came to rest, and Nuh was rewarded for his patience."
+   }
+  ],
+  "card": "Allah asked Nuh to build a huge ark, and then came the great flood."
+ },
+ {
+  "slug": "ibrahim",
+  "title": "Prophet Ibrahim",
+  "tagline": "The Friend of Allah — Khalilullah",
+  "emoji": "🔥",
+  "grad": "linear-gradient(135deg, #784212, #e67e22)",
+  "desc": "Read the story of Prophet Ibrahim and his courage in a simple Quran story format for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌙 The Stars, the Moon and the Sun",
+    "p": [
+     "Long ago, in a land where people worshipped idols, statues, and even the stars, lived a young man named <strong>Ibrahim</strong>. Allah had guided his heart to the truth, and he wanted to help his people see it too.",
+     "One night, Ibrahim pointed to a bright star and said to his people, \"Is this my Lord?\" But when the star set and disappeared, he said, \"I do not love things that disappear.\"",
+     "Then he pointed to the glowing moon, and later to the big, blazing sun. \"This is bigger!\" But they set too. Ibrahim was teaching his people with clever questions: how can something that disappears be God?",
+     "Then he declared the truth clearly: <em>\"I have turned my face toward the One who created the heavens and the earth, as a true believer, and I am not of those who associate partners with Allah.\"</em> Allah tells us this was the argument He gave Ibrahim against his people (Al-An'am 6:83)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا",
+    "en": "\"Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth...\"",
+    "ref": "Surah Al-An'am (6:79)"
+   },
+   {
+    "type": "section",
+    "h": "🪨 Smashing the Idols!",
+    "p": [
+     "Ibrahim's father, <strong>Azar</strong>, worshipped idols too. Ibrahim spoke to him gently and with respect, saying, <em>\"O my father, why do you worship something that cannot hear, cannot see, and cannot help you at all?\"</em> (Maryam 19:42)",
+     "But his people would not listen. One day, while the people were away, Ibrahim went to the place of their idols, where food had been left out in front of them.",
+     "He said to the idols: <em>\"Do you not eat? Why do you not speak?\"</em> Then Ibrahim broke all the idols into pieces, except the biggest one, so that the people might come back to it and think.",
+     "When the people came back and saw the broken idols, they were furious! <em>\"Who did this to our gods?\"</em> They brought Ibrahim before everyone and asked, \"Did you do this?\"",
+     "Ibrahim answered cleverly: <em>\"Rather, this biggest one did it. So ask them, if they can speak!\"</em> The people looked down and admitted, <em>\"You know these cannot speak.\"</em> Ibrahim replied: <em>\"Then do you worship, instead of Allah, things that cannot benefit you or harm you at all?\"</em> (Al-Anbiya 21:62–66)"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🔥 Into the Fire!",
+    "p": [
+     "Instead of thinking, the people became angry. They said, <em>\"Burn him and support your gods!\"</em> (Al-Anbiya 21:68) They gathered a huge amount of wood and lit an enormous fire.",
+     "But Ibrahim was not afraid. He trusted Allah completely. When he was thrown into the fire, he said: <em>\"HasbunAllahu wa ni'mal wakeel\"</em>: \"Allah is enough for us, and He is the best One to trust.\" (Reported by Al-Bukhari)",
+     "Then Allah gave the most amazing command in all of history: <strong>\"O fire! Be cool and safe upon Ibrahim!\"</strong>",
+     "The fire obeyed Allah! It did not harm Ibrahim at all, and he came out safe and sound.",
+     "The people were astonished. Ibrahim's faith had triumphed over the mightiest fire!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ",
+    "en": "\"We said: 'O fire! Be cool and safe upon Ibrahim!'\"",
+    "ref": "Surah Al-Anbiya (21:69)"
+   },
+   {
+    "type": "section",
+    "h": "🕌 Building the Kaaba",
+    "p": [
+     "Ibrahim went on to do many great things. Allah blessed him with two sons — <strong>Ismail</strong> and <strong>Ishaq</strong>. Ibrahim and his son Ismail together built the most sacred house of worship on Earth — the <strong>Kaaba</strong> in Makkah!",
+     "As they laid the stones, they prayed: <em>\"Our Lord, accept this from us. Indeed, You are the Hearing, the Knowing.\"</em>",
+     "That same Kaaba stands today, and millions of Muslims travel from all over the world every year to visit it during Hajj — following the legacy of Prophet Ibrahim!",
+     "Because of his unshakeable faith and love for Allah, Ibrahim was given the most beautiful title: <strong>Khalilullah</strong> — the Friend of Allah."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤔",
+    "t": "<strong>Think and question.</strong> Ibrahim used his mind to find the truth. We should always think about who created us and why."
+   },
+   {
+    "icon": "💪",
+    "t": "<strong>Be brave for the truth.</strong> Even when everyone was against him, Ibrahim stood firm. Be brave when you know something is right."
+   },
+   {
+    "icon": "🔥",
+    "t": "<strong>Trust in Allah completely.</strong> When Ibrahim trusted Allah, even fire became cool. When we trust Allah, He protects us."
+   },
+   {
+    "icon": "🕌",
+    "t": "<strong>Leave a good legacy.</strong> Ibrahim built the Kaaba which Muslims visit to this day. Do good things that will last!"
+   }
+  ],
+  "card": "Ibrahim stood bravely for truth and Allah made the blazing fire cool and safe."
+ },
+ {
+  "slug": "yusuf",
+  "title": "Prophet Yusuf",
+  "tagline": "The Most Beautiful Story in the Quran",
+  "emoji": "⭐",
+  "grad": "linear-gradient(135deg, #4a235a, #9b59b6)",
+  "desc": "Read the story of Prophet Yusuf with simple lessons about patience and forgiveness for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "✨ A Dream of Stars",
+    "p": [
+     "When Prophet Yusuf (Joseph) was a young boy, he had an incredible dream. He told his father, Prophet <strong>Ya'qub (Jacob)</strong>: <em>\"Father! I saw eleven stars, the sun, and the moon — all bowing down to me!\"</em>",
+     "His father was a prophet and he understood this dream meant something amazing — Yusuf would one day become a great leader. He told Yusuf: <em>\"Do not tell your brothers about this dream, or they may try to harm you. Shaytan is a clear enemy to man.\"</em>",
+     "Yusuf was his father's most beloved son, and his brothers knew it. Their hearts filled with jealousy. They hatched a terrible plan."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ",
+    "en": "\"We relate to you the best of stories...\"",
+    "ref": "Surah Yusuf (12:3)"
+   },
+   {
+    "type": "section",
+    "h": "🕳️ Thrown into a Well",
+    "p": [
+     "Yusuf's brothers convinced their father to let them take Yusuf on a trip. Once far from home, they grabbed young Yusuf and threw him into a deep, dark well! They went home and lied to their father, saying a wolf had eaten him — showing his shirt stained with false blood as \"proof.\"",
+     "Old Ya'qub wept and wept. He was heartbroken but he said: <em>\"Beautiful patience. And Allah is the one sought for help against what you describe.\"</em>",
+     "But alone in the dark well, Yusuf was not abandoned. Allah comforted him and revealed: <em>\"Do not worry — one day you will remind your brothers of what they did to you.\"</em>",
+     "Soon, a caravan of travellers passed by. They dropped their bucket into the well — and up came Yusuf! They took him with them to Egypt and sold him as a slave."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🏛️ From Slave to Trusted Servant",
+    "p": [
+     "In Egypt, Yusuf was bought by a powerful man named <strong>Al-Aziz</strong>. Al-Aziz saw something special in this young man and treated him well. Yusuf grew up to be handsome, intelligent, and deeply faithful to Allah.",
+     "But trouble found him again. Al-Aziz's wife tried to tempt Yusuf into doing wrong. Yusuf refused completely and ran away. She grabbed his shirt from behind, tearing it. Her husband came home and she lied, saying Yusuf had tried to harm her!",
+     "But the torn shirt told the truth: it was torn from the back, which showed that Yusuf had been running <em>away</em>. Everyone could see that Yusuf was innocent.",
+     "Even though he was innocent, Yusuf was put in prison. But even in prison, Yusuf kept his faith, helped others, and was known for his good character."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "👑 Explaining the King's Dream",
+    "p": [
+     "In prison, Yusuf could explain dreams. One day, the King of Egypt had a puzzling dream: <em>seven fat cows eaten by seven thin cows, and seven green stalks of wheat alongside seven dry ones.</em> No one could explain it!",
+     "Yusuf was brought to the king. He said: <em>\"You will have seven years of great harvest. Then seven years of severe drought will come. Save food during the good years for the bad years ahead!\"</em>",
+     "The king was amazed and asked for Yusuf to be brought to him. But Yusuf would not leave prison until his name was cleared! The truth came out, and everyone admitted that Yusuf had done nothing wrong. Then Yusuf said, <em>\"Put me in charge of the storehouses of the land; I am a careful keeper, and I know the work.\"</em> (Yusuf 12:55) A boy who was thrown into a well became one of the most trusted men in Egypt!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِي الْأَرْضِ",
+    "en": "\"And thus We established Yusuf in the land...\"",
+    "ref": "Surah Yusuf (12:56)"
+   },
+   {
+    "type": "section",
+    "h": "🤗 Family Reunited — Forgiveness Wins!",
+    "p": [
+     "When the drought came, people from all over came to Egypt for food — including Yusuf's brothers! They didn't recognise him, but Yusuf recognised them immediately.",
+     "After testing them and seeing they had changed, Yusuf finally revealed himself. He said: <em>\"I am Yusuf, and this is my brother. Allah has been gracious to us.\"</em>",
+     "His brothers fell to their knees in shame and fear. They said, \"By Allah, Allah has preferred you over us!\" But instead of anger, Yusuf said the most beautiful words: <em>\"No blame upon you today. May Allah forgive you. He is the Most Merciful.\"</em>",
+     "Yusuf sent his shirt to his father, and when it was placed on Ya'qub's face, Allah gave him back his sight! Then the whole family came to Egypt. Yusuf raised his parents up onto the throne, and they all bowed to him, just like the dream from his childhood. (This was a bow of greeting and respect that was allowed in their time; in Islam, we bow and prostrate only to Allah.) Yusuf said: <em>\"O my father, this is the meaning of my dream from before. My Lord has made it come true.\"</em> (Yusuf 12:100)",
+     "Yusuf looked up and said: <em>\"My Lord! You have given me power and taught me the interpretation of events. Creator of the heavens and earth — You are my protector in this world and the Hereafter. Let me die a Muslim and join me with the righteous.\"</em>"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🌈",
+    "t": "<strong>After every hardship comes ease.</strong> Yusuf went from a well → slave → prison → king. Allah's plan is always better than ours."
+   },
+   {
+    "icon": "💚",
+    "t": "<strong>Forgiveness is strength, not weakness.</strong> Yusuf forgave his brothers who threw him in a well. True strength is in forgiving."
+   },
+   {
+    "icon": "🛡️",
+    "t": "<strong>Stay away from sin, even when it's hard.</strong> Yusuf chose prison over doing wrong. Righteousness always wins in the end."
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>Never stop trusting Allah.</strong> Through every trial, Yusuf kept his faith — and Allah kept raising him higher."
+   }
+  ],
+  "card": "From a dark well to a royal palace, Yusuf's story is full of patience and forgiveness."
+ },
+ {
+  "slug": "musa",
+  "title": "Prophet Musa",
+  "tagline": "The One Who Spoke with Allah — Kalimullah",
+  "emoji": "🌊",
+  "grad": "linear-gradient(135deg, #0e6655, #1abc9c)",
+  "desc": "Read the story of Prophet Musa and the sea miracle in a fun Quran story format for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "👶 A Baby in a Basket",
+    "p": [
+     "In ancient Egypt, a cruel king called <strong>Pharaoh (Fir'awn)</strong> ruled the land. He claimed to be a god and treated the Children of Israel very badly.",
+     "Pharaoh ordered that the baby boys of the Children of Israel be killed. It was a frightening time. But when baby Musa was born, Allah inspired his mother: <em>\"Nurse him, and when you fear for him, put him into the river, and do not fear and do not grieve. We will return him to you and make him one of the messengers.\"</em>",
+     "She placed baby <strong>Musa (Moses)</strong> in a little box and let the river carry him. Pharaoh's family picked him up, and Pharaoh's wife loved the baby straight away. She said: <em>\"He will be a comfort for my eye and yours. Do not kill him; perhaps he will benefit us.\"</em> (Al-Qasas 28:9) And Allah returned Musa to his own mother to nurse him!",
+     "And so the very child Pharaoh feared was raised in his own home — fed, clothed, and educated as a prince. Allah's plan was already in motion!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَأَوْحَيْنَا إِلَىٰ أُمِّ مُوسَىٰ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ",
+    "en": "\"And We inspired the mother of Moses: 'Nurse him. But when you fear for him, cast him into the river and do not fear...'\"",
+    "ref": "Surah Al-Qasas (28:7)"
+   },
+   {
+    "type": "section",
+    "h": "🌿 The Burning Bush",
+    "p": [
+     "Musa grew up strong and wise. One day he tried to stop a fight and struck an Egyptian man, and the man died. Musa had not meant to kill him. He was very sorry and asked Allah to forgive him, and Allah forgave him. Then Musa had to leave Egypt. He travelled to a land called Madyan, where he worked, married, and started a family.",
+     "Years later, Musa was travelling with his family through the desert at night when he saw something extraordinary — a <strong>fire burning in a bush</strong> on the side of a mountain called Tur Sinai. He went closer to warm his family.",
+     "Then a voice spoke from the fire: <em>\"O Musa! I am Allah, Lord of all the worlds. Remove your sandals — you are in the sacred valley of Tuwa. I have chosen you, so listen to what is revealed.\"</em>",
+     "Musa trembled with awe. Allah spoke directly to him — this was the moment Musa became a prophet! Allah gave him two miracles: his staff could turn into a snake, and his hand could glow with brilliant white light.",
+     "<em>\"Go to Pharaoh,\"</em> Allah commanded. <em>\"Indeed, he has transgressed all bounds.\"</em>"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🐍 Miracles vs. Magicians",
+    "p": [
+     "Musa and his brother <strong>Harun (Aaron)</strong> went before Pharaoh. They said: <em>\"We are messengers from the Lord of the Worlds. Let the Children of Israel go with us!\"</em>",
+     "Pharaoh laughed. \"Who is this 'Lord of the Worlds'? I am your lord!\" He challenged Musa to a contest — his best magicians against Musa.",
+     "On the day of the contest, the magicians threw their ropes and staffs, and by their magic they seemed to be moving like snakes! The crowd gasped. But Allah told Musa to throw his staff, and it swallowed up everything they had faked!",
+     "The magicians recognised a real miracle immediately. They fell to the ground in prostration and declared: <em>\"We believe in the Lord of Musa and Harun!\"</em> Even Pharaoh's best magicians became believers!",
+     "But Pharaoh's heart remained hard. He refused to free the Israelites even as Allah sent plague after plague upon Egypt: floods, locusts, lice, frogs, and blood. Each time, Pharaoh begged Musa to remove the punishment and promised to let the people go — but each time, he broke his promise."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🌊 The Sea Splits!",
+    "p": [
+     "Finally, Allah commanded Musa to lead the Children of Israel out of Egypt at night. Thousands of people followed Musa through the desert toward the sea. Then Pharaoh changed his mind again — he gathered his mighty army and chased after them!",
+     "The Israelites reached the sea. Pharaoh's army was closing in behind them. The people panicked: <em>\"We are going to be caught!\"</em>",
+     "But Musa said calmly and firmly: <strong>\"No! My Lord is with me — He will guide me!\"</strong>",
+     "Allah commanded Musa: <em>\"Strike the sea with your staff!\"</em> Musa struck the water — and the sea split into two towering walls of water, with a dry path in the middle! The Israelites walked through the sea on dry ground, with walls of water on either side.",
+     "Pharaoh and his army charged after them into the path — but when the last Israelite reached the other side, the waters crashed back together, swallowing Pharaoh and his entire army.",
+     "As he drowned, Pharaoh cried out: <em>\"I believe in the God of the Children of Israel!\"</em> But it was too late. Allah said that Pharaoh's body would be saved as a sign for the people who came after (Yunus 10:92)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "فَأَوْحَيْنَا إِلَىٰ مُوسَىٰ أَنِ اضْرِب بِّعَصَاكَ الْبَحْرَ ۖ فَانفَلَقَ",
+    "en": "\"So We inspired Moses: 'Strike the sea with your staff.' And it split apart...\"",
+    "ref": "Surah Al-Shu'ara (26:63)"
+   },
+   {
+    "type": "section",
+    "h": "⛰️ The Tablets on the Mountain",
+    "p": [
+     "Later, Allah called Musa to the mountain and gave him the <strong>Tawrah (Torah)</strong>, written on tablets, with guidance and light for the Children of Israel (Al-A'raf 7:145).",
+     "Allah gave Musa the greatest honour: He was called <strong>Kalimullah</strong> — the one who spoke with Allah directly!"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🌊",
+    "t": "<strong>Allah's plan always wins.</strong> The baby Pharaoh feared was raised in his own palace. No plan can overpower Allah's plan!"
+   },
+   {
+    "icon": "💪",
+    "t": "<strong>Be brave, not panicked.</strong> When the sea was in front and the army behind, Musa said \"Allah is with me.\" Face your fears with faith!"
+   },
+   {
+    "icon": "👑",
+    "t": "<strong>No one is above Allah.</strong> Pharaoh said \"I am your Lord\" — but he drowned. Pride and arrogance lead to destruction."
+   },
+   {
+    "icon": "⏰",
+    "t": "<strong>Don't wait until the last moment.</strong> Pharaoh only believed when he was drowning. We should turn to Allah while we still have the chance."
+   }
+  ],
+  "card": "Musa spoke to Allah and crossed the sea through a miraculous path."
+ },
+ {
+  "slug": "sulaiman",
+  "title": "Prophet Sulaiman",
+  "tagline": "The Wisest King Who Ever Lived",
+  "emoji": "👑",
+  "grad": "linear-gradient(135deg, #7d6608, #f1c40f)",
+  "desc": "Read the story of Prophet Sulaiman and his wisdom in this kid-friendly Quran story collection.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🎁 A Very Special Du'a",
+    "p": [
+     "Prophet <strong>Sulaiman (Solomon)</strong> was the son of Prophet Dawud (David). Allah gave him great wisdom. Once, a hard case was brought to Dawud about sheep that had wandered into a farmer's field at night and eaten the crops, and Allah gave Sulaiman the understanding to judge it wisely (Al-Anbiya 21:78–79).",
+     "Sulaiman made a special du'a. First he asked Allah to forgive him, and then he asked for a kingdom like no other:",
+     "<em>\"My Lord! Forgive me and grant me a kingdom unlike any given to anyone after me. You are the Giver of Gifts!\"</em>",
+     "Allah answered his du'a and gave Sulaiman an amazing kingdom: the wind moved by his command, and even the jinn worked for him, all by Allah's permission."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَّا يَنبَغِي لِأَحَدٍ مِّن بَعْدِي",
+    "en": "\"My Lord! Forgive me and grant me a kingdom such as will not belong to anyone after me...\"",
+    "ref": "Surah Sad (38:35)"
+   },
+   {
+    "type": "section",
+    "h": "🐜 The Little Ant",
+    "p": [
+     "Allah gave Sulaiman an amazing gift: <strong>he was taught the speech of the birds</strong>, and Allah even let him hear what a tiny ant said!",
+     "One day, Sulaiman was marching with his great army of people, jinn, and birds when they came to a valley of ants. One little ant called out to the others: <em>\"O ants! Go into your homes, so that Sulaiman and his army do not crush you without noticing!\"</em> (An-Naml 27:18)",
+     "Sulaiman heard this and smiled. He was touched that the little ant was protecting her community. He thanked Allah and said: <em>\"My Lord, inspire me to be grateful for Your blessing upon me and upon my parents, and to do good deeds that please You.\"</em>",
+     "Even a tiny ant knew how to look after others, and a great king stopped to thank Allah. What a beautiful moment!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ ۖ وَقَالَ يَا أَيُّهَا النَّاسُ عُلِّمْنَا مَنطِقَ الطَّيْرِ",
+    "en": "\"And Solomon inherited David and said: 'O people! We have been taught the language of birds...'\"",
+    "ref": "Surah An-Naml (27:16)"
+   },
+   {
+    "type": "section",
+    "h": "🦅 The Hoopoe Bird's Report",
+    "p": [
+     "Sulaiman had a bird called the <strong>Hudhud (Hoopoe)</strong>. One day, Sulaiman noticed the Hudhud was missing! He said: <em>\"Why do I not see the Hudhud? Is he absent?\"</em> and said the bird would need a very good reason.",
+     "The Hudhud soon returned with big news: <em>\"I have found out something you do not know! I come from the land of Saba (Sheba).\"</em> It was ruled by a queen with a magnificent throne, but she and her people worshipped the sun instead of Allah. (Muslim tradition calls her <strong>Bilqis</strong>.)",
+     "Sulaiman sent her a letter that began <em>\"In the name of Allah, the Most Merciful, the Most Kind,\"</em> inviting her to worship Allah alone. The queen first sent Sulaiman a rich gift to test him, but he sent it back, saying that what Allah had given him was better. So the queen decided to come and visit Sulaiman herself."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "✨ The Throne and the Glass Floor",
+    "p": [
+     "Before the queen arrived, Sulaiman asked his court: <em>\"Who can bring me her throne before she arrives?\"</em> One of the Jinn said he could bring it before the meeting ended. But a man who had knowledge of the Book said: <strong>\"I can bring it to you in the blink of an eye!\"</strong>",
+     "And just like that — the massive throne appeared before Sulaiman! He said: <em>\"This is from the grace of my Lord to test me — will I be grateful or ungrateful?\"</em>",
+     "When the queen arrived, she was shown into a grand hall with a floor of smooth glass so clear that it looked like water. She lifted the hem of her dress, thinking it was a pool! Then she saw a throne that looked just like hers.",
+     "The queen was overwhelmed. She declared: <em>\"My Lord! I have wronged myself, and I submit with Sulaiman to Allah, Lord of all the worlds!\"</em> She became a believer!"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🙏",
+    "t": "<strong>Ask Allah for forgiveness first.</strong> Before asking for anything else, Sulaiman said \"My Lord, forgive me.\" That is a beautiful way to make du'a."
+   },
+   {
+    "icon": "🐜",
+    "t": "<strong>Be kind to small creatures.</strong> Even a tiny ant's words moved Sulaiman's heart. Be kind to every living thing, no matter how small."
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>Always thank Allah for blessings.</strong> When Sulaiman was given incredible power, he said \"This is from the grace of my Lord.\" Never forget to be grateful!"
+   },
+   {
+    "icon": "💌",
+    "t": "<strong>Invite with kindness.</strong> Sulaiman invited the Queen to Islam with a letter — not with force or war. Kindness changes hearts."
+   }
+  ],
+  "card": "The wise king who was taught the speech of birds, heard a little ant, and always thanked Allah."
+ },
+ {
+  "slug": "yunus",
+  "title": "Prophet Yunus",
+  "tagline": "The Man of the Whale — Dhul-Nun",
+  "emoji": "🐋",
+  "grad": "linear-gradient(135deg, #1a2a5c, #2980b9)",
+  "desc": "Read the story of Prophet Yunus and the whale in a gentle Quran story format for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "📣 The Prophet Who Left Too Soon",
+    "p": [
+     "Prophet <strong>Yunus (Jonah)</strong> was sent to guide the people of a city called <strong>Nineveh</strong> (in modern-day Iraq). He called them to worship Allah, but the people refused to listen and kept turning away from the truth.",
+     "The people would not listen, and Yunus left his people in anger, before Allah had given him permission to leave (Al-Anbiya 21:87). He went down to the sea.",
+     "This was a mistake. A prophet should not leave his mission without Allah's command. And Yunus was about to learn this lesson in the most extraordinary way."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "⚓ A Storm at Sea",
+    "p": [
+     "Yunus boarded a ship that was full of people. Out at sea, the ship was in danger, and the people on board decided that someone had to leave the ship.",
+     "They drew lots, a way of choosing by chance, and the lot fell on <strong>Yunus</strong> (As-Saffat 37:141).",
+     "So Yunus went into the stormy sea.",
+     "And then a <strong>huge fish</strong> (many people say a whale) swallowed him whole, by Allah's command!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "فَالْتَقَمَهُ الْحُوتُ وَهُوَ مُلِيمٌ",
+    "en": "\"Then the whale swallowed him, and he was blameworthy.\"",
+    "ref": "Surah As-Saffat (37:142)"
+   },
+   {
+    "type": "section",
+    "h": "🌑 Three Layers of Darkness",
+    "p": [
+     "Imagine being inside a huge fish! The scholars of tafsir explain that there were three darknesses around him: the darkness of the fish's belly, the darkness of the deep sea, and the darkness of the night.",
+     "But Yunus did not despair. He turned to Allah with complete and utter sincerity. He called out one of the most powerful prayers ever spoken:"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+    "en": "\"There is no god except You! Glory be to You! Indeed, I have been of the wrongdoers!\"",
+    "ref": "Surah Al-Anbiya (21:87)"
+   },
+   {
+    "type": "section",
+    "h": "",
+    "p": [
+     "This prayer — known as <strong>Du'a Yunus</strong> — is one of the most powerful prayers in Islam. In it, Yunus praised Allah, admitted his mistake, and begged for forgiveness. He didn't blame anyone else or make excuses. He simply said: <em>\"I was wrong.\"</em>"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🌅 Cast onto the Shore",
+    "p": [
+     "Allah heard Yunus's prayer and accepted his repentance. The fish cast Yunus out onto the shore.",
+     "Yunus was weak and ill. Allah made a gourd plant grow over him to give him shade while he recovered (As-Saffat 37:145–146).",
+     "Then Allah sent Yunus to a people of a hundred thousand or more, and they believed! (As-Saffat 37:147–148) Allah also tells us that the people of Yunus believed and were saved from punishment (Yunus 10:98).",
+     "What a happy ending! Yunus admitted his mistake, turned back to Allah, and Allah turned his hardship into a great blessing."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "فَلَوْلَا أَنَّهُ كَانَ مِنَ الْمُسَبِّحِينَ ۝ لَلَبِثَ فِي بَطْنِهِ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+    "en": "\"Had he not been of those who glorify Allah, he would have remained in its belly until the Day of Resurrection.\"",
+    "ref": "Surah As-Saffat (37:143–144)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤲",
+    "t": "<strong>Du'a Yunus is a powerful prayer.</strong> When you're in trouble, say: \"La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin.\" It's one of the greatest prayers ever!"
+   },
+   {
+    "icon": "💚",
+    "t": "<strong>Never give up on people.</strong> Even if people don't listen for a long time, they may still turn back to Allah. Keep making du'a for them!"
+   },
+   {
+    "icon": "😔",
+    "t": "<strong>Admitting mistakes is strength.</strong> Yunus didn't make excuses — he said \"I was wrong.\" Honest repentance is always accepted by Allah."
+   },
+   {
+    "icon": "✨",
+    "t": "<strong>Allah can hear you from anywhere.</strong> Even from inside a whale, at the bottom of the sea — Allah heard Yunus. He hears you too, always!"
+   }
+  ],
+  "card": "Yunus prayed from the darkness inside the huge fish, and Allah saved him."
+ },
+ {
+  "slug": "kahf",
+  "title": "The People of the Cave",
+  "tagline": "Ashab Al-Kahf — The Sleepers of the Cave",
+  "emoji": "🐕",
+  "grad": "linear-gradient(135deg, #641e16, #e74c3c)",
+  "desc": "Read the story of the People of the Cave in a simple and engaging Quran story format for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌍 A City That Forgot Allah",
+    "p": [
+     "Long ago, the people of a city had turned away from Allah and were worshipping false gods. Anyone who believed in Allah alone was in danger.",
+     "But in this city, a group of <strong>young men</strong> — brave and faithful — believed in Allah with all their hearts. They talked among themselves and said: <em>\"Our Lord is the Lord of the heavens and earth. We will never call upon any god besides Him. If we did, we would have said something outrageous!\"</em>",
+     "These young men refused to bow to idols. They stood up for the truth in a city that had forgotten it. But soon, the king and the people found out — and the young men were in danger!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "رَّبُّنَا رَبُّ السَّمَاوَاتِ وَالْأَرْضِ لَن نَّدْعُوَ مِن دُونِهِ إِلَٰهًا",
+    "en": "\"Our Lord is the Lord of the heavens and the earth. We will never call upon any god other than Him...\"",
+    "ref": "Surah Al-Kahf (18:14)"
+   },
+   {
+    "type": "section",
+    "h": "🏃 Running to the Cave",
+    "p": [
+     "Fearing for their lives, the young men — along with their loyal <strong>dog</strong> — fled the city and ran to the mountains. They found a cave and went inside, asking Allah to protect them and surround them with His mercy.",
+     "They prayed: <em>\"Our Lord! Grant us mercy from Yourself and guide us rightly in our affairs!\"</em>",
+     "And then something miraculous happened. Allah made them fall into a deep, peaceful sleep inside the cave, and they slept for <strong>300 years, plus nine</strong>! (Al-Kahf 18:25)",
+     "While they slept, Allah turned them from side to side. Their dog lay at the entrance of the cave with its front legs stretched out. When the sun rose, it moved away from the cave to the right, and when it set, it passed them by on the left (Al-Kahf 18:17).",
+     "If anyone had seen them, they would have been terrified and run away — for Allah had filled them with awe. They looked like they were awake, but they were sleeping!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ",
+    "en": "\"And you would think them awake, while they were asleep...\"",
+    "ref": "Surah Al-Kahf (18:18)"
+   },
+   {
+    "type": "section",
+    "h": "😲 Waking Up — After 309 Years!",
+    "p": [
+     "After all those years, Allah woke them up. They looked at each other, and one of them asked: <em>\"How long have we stayed here?\"</em>",
+     "Some said: \"A day, or part of a day.\" Others said they couldn't tell. They decided: <em>\"Allah knows best how long you have stayed. Now, let's send one of us to the city to buy food — but be careful! If they discover us, they will stone us or force us back to their religion!\"</em>",
+     "One of them took a silver coin and went carefully into the city to buy some pure, good food (Al-Kahf 18:19). But the world had changed while they slept!",
+     "Allah let the people of the city find out about the young men. It became a sign that Allah's promise is true and that the Day of Resurrection will surely come (Al-Kahf 18:21)."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🐕 The Faithful Dog",
+    "p": [
+     "One of the sweetest details of this story is the dog, which stayed at the entrance of the cave with the young believers.",
+     "Because the dog was in the company of the believers, <strong>it is mentioned in the Quran!</strong> Allah even mentions the dog when He tells us how people would guess the number of the sleepers (Al-Kahf 18:22).",
+     "This reminds us: when you are in the company of good people doing good things, even you are elevated and remembered. <em>Choose your friends wisely!</em>"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "📖 Why Surah Al-Kahf is Special",
+    "p": [
+     "The story of the People of the Cave is so important that Allah named an entire chapter of the Quran after them — <strong>Surah Al-Kahf</strong> (Chapter 18).",
+     "The Prophet Muhammad ﷺ taught that whoever reads Surah Al-Kahf on Friday will have a <strong>light (noor)</strong> between the two Fridays (reported by Al-Hakim and Al-Bayhaqi). He also taught that whoever memorises the first ten verses of Surah Al-Kahf will be protected from the Dajjal (reported by Muslim).",
+     "So every Friday, try to read Surah Al-Kahf — and remember the brave young men who chose Allah over everything!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى",
+    "en": "\"Indeed, they were youths who believed in their Lord, and We increased them in guidance.\"",
+    "ref": "Surah Al-Kahf (18:13)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "💪",
+    "t": "<strong>Be brave in your faith, even when you stand alone.</strong> These young men were surrounded by idol worshippers but refused to give up their belief in Allah."
+   },
+   {
+    "icon": "🐕",
+    "t": "<strong>Good friends lift you up.</strong> The dog was honoured just for being with the believers. The people you spend time with affect who you become."
+   },
+   {
+    "icon": "📖",
+    "t": "<strong>Read Surah Al-Kahf on Fridays.</strong> The Prophet ﷺ said it brings light, and its first ten verses protect from the Dajjal. Start this beautiful habit today!"
+   },
+   {
+    "icon": "🌅",
+    "t": "<strong>Allah always protects those who trust in Him.</strong> When the youth ran to the cave saying \"Our Lord, give us mercy from You!\", He protected them for 309 years!"
+   }
+  ],
+  "card": "Young believers trusted Allah and slept safely in a cave for 309 years, with their dog at the door."
+ },
+ {
+  "slug": "ismail",
+  "title": "Prophet Ismail",
+  "tagline": "Trust, Zamzam, and Building the Ka'bah",
+  "emoji": "💧",
+  "grad": "linear-gradient(135deg, #9f7421, #deb252)",
+  "desc": "Read the story of Prophet Ismail, Zamzam, and the building of the Ka'bah in a kid-friendly format.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🏜️ A Desert Journey",
+    "p": [
+     "Prophet Ibrahim loved Allah and trusted Him completely. One day, Allah commanded Ibrahim to leave his wife Hajar and baby Ismail in the barren valley of Makkah. There were no farms, no houses, and no flowing river there.",
+     "Hajar asked, <em>\"Did Allah command you to do this?\"</em> Ibrahim answered yes. Hajar then said with full trust, <em>\"Then Allah will not abandon us.\"</em> That was a heart full of faith."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "رَبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ",
+    "en": "\"Our Lord, I have settled some of my offspring in a valley with no crops...\"",
+    "ref": "Surah Ibrahim (14:37)"
+   },
+   {
+    "type": "section",
+    "h": "💧 The Miracle of Zamzam",
+    "p": [
+     "Soon their food and water ran out. Baby Ismail cried from thirst, and Hajar ran desperately between the hills of Safa and Marwah looking for help.",
+     "Then Allah sent relief. By Allah's command, an angel came, and water gushed out of the ground near baby Ismail. Hajar quickly built a little wall of sand around it to keep the water from running away (reported by Al-Bukhari).",
+     "That blessed spring became the well of Zamzam, and it still gives water today. Allah turned a silent desert into a place of life and hope."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🐑 The Great Test",
+    "p": [
+     "When Ismail was old enough to walk and work beside his father, Ibrahim saw in a dream that he was sacrificing his son. The dreams of prophets are true, so this was a command from Allah, and a very big test.",
+     "Ibrahim told Ismail about the dream. Ismail answered with amazing faith: <em>\"O my father, do as you are commanded. You will find me, if Allah wills, among the patient.\"</em> (As-Saffat 37:102)",
+     "Father and son both obeyed Allah. But Allah called out: <em>\"O Ibrahim, you have fulfilled the vision!\"</em> and saved Ismail, sending a great ram to be sacrificed instead (As-Saffat 37:104–107). Every Eid al-Adha, Muslims remember this story of obedience and trust."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ ۖ سَتَجِدُنِي إِن شَاءَ اللَّهُ مِنَ الصَّابِرِينَ",
+    "en": "\"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\"",
+    "ref": "Surah As-Saffat (37:102)"
+   },
+   {
+    "type": "section",
+    "h": "🕋 Father and Son Together",
+    "p": [
+     "Ismail grew into a truthful, patient, and obedient young man. When Ibrahim returned, he found a son who loved Allah just as much as he did.",
+     "Later, Allah honoured Ibrahim and Ismail with a great task: rebuilding the Ka'bah. Together they lifted the stones and prayed, <em>\"Our Lord, accept this from us. You are the All-Hearing, the All-Knowing.\"</em>",
+     "Their work became a sign for all Muslims. Every year, millions of believers visit Makkah, remember Hajar's running, and drink from Zamzam."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤍",
+    "t": "<strong>Trust in Allah brings strength.</strong> Hajar trusted Allah even in the middle of a desert."
+   },
+   {
+    "icon": "🏃",
+    "t": "<strong>We do our part and rely on Allah.</strong> Hajar kept trying, and Allah sent relief."
+   },
+   {
+    "icon": "🐑",
+    "t": "<strong>Obey Allah with a willing heart.</strong> Ismail trusted Allah and his father, and Allah rewarded them both."
+   },
+   {
+    "icon": "🕋",
+    "t": "<strong>Serving Allah is an honour.</strong> Ibrahim and Ismail worked together on the Ka'bah."
+   },
+   {
+    "icon": "💧",
+    "t": "<strong>Allah provides in amazing ways.</strong> Zamzam is a reminder that Allah never forgets His servants."
+   }
+  ],
+  "card": "A story of trust, Zamzam water, and helping build the Ka'bah with Ibrahim."
+ },
+ {
+  "slug": "ayub",
+  "title": "Prophet Ayub",
+  "tagline": "A Story of Patience and Trust",
+  "emoji": "🤲",
+  "grad": "linear-gradient(135deg, #628fb1, #8eb8d7)",
+  "desc": "Read the story of Prophet Ayub and learn about patience, gratitude, and trust in Allah.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌿 Blessed and Thankful",
+    "p": [
+     "Prophet Ayub was known for his worship, kindness, and gratitude. Allah blessed him with family, health, and wealth, and Ayub always thanked Allah for every blessing.",
+     "But the real beauty of Ayub's story came when his life changed. Hard times arrived, one after another, and Ayub lost much of what he had."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "⏳ Hardship with Patience",
+    "p": [
+     "Ayub became ill and weak for a long time. Through it all, he never complained about Allah and never stopped making du'a. He stayed patient, gentle, and faithful.",
+     "He prayed with respect and humility, <em>\"Indeed, hardship has touched me, and You are the Most Merciful of those who show mercy.\"</em>"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+    "en": "\"Indeed, hardship has touched me, and You are the Most Merciful of the merciful.\"",
+    "ref": "Surah Al-Anbiya (21:83)"
+   },
+   {
+    "type": "section",
+    "h": "💦 Relief from Allah",
+    "p": [
+     "Allah answered Ayub's prayer. He told him: <em>\"Strike the ground with your foot. Here is cool water to wash with and to drink.\"</em> (Sad 38:42) Ayub washed and drank, and Allah healed him.",
+     "Allah gave him back his family and twice as much again, as a mercy (Sad 38:43). Allah praised him: <em>\"Indeed, We found him patient. What an excellent servant!\"</em> (Sad 38:44)"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "⏳",
+    "t": "<strong>Patience is powerful.</strong> Ayub stayed patient for a long time without losing hope."
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>Make du'a in hardship.</strong> Ayub turned to Allah with beautiful words."
+   },
+   {
+    "icon": "💚",
+    "t": "<strong>Allah's mercy is greater than our pain.</strong> Relief can come after even the hardest days."
+   },
+   {
+    "icon": "🌤️",
+    "t": "<strong>Stay grateful in every season.</strong> Ayub thanked Allah in ease and in hardship."
+   }
+  ],
+  "card": "Ayub stayed patient through hardship and never stopped trusting Allah."
+ },
+ {
+  "slug": "isa",
+  "title": "Prophet Isa",
+  "tagline": "A Messenger of Mercy and Truth",
+  "emoji": "🕊️",
+  "grad": "linear-gradient(135deg, #3f95c5, #87d1f4)",
+  "desc": "Read the story of Prophet Isa in a simple, respectful, kid-friendly Quran story format.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌟 A Miraculous Birth",
+    "p": [
+     "Allah chose Maryam for a very special honour. By Allah's command, she gave birth to Prophet Isa without a father. This was one of the great miracles of Allah.",
+     "When people were shocked and confused, Allah made baby Isa speak from the cradle. He declared that he was a servant of Allah and a prophet."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا",
+    "en": "\"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet.\"",
+    "ref": "Surah Maryam (19:30)"
+   },
+   {
+    "type": "section",
+    "h": "🕊️ A Message of Mercy",
+    "p": [
+     "As he grew, Isa called people to worship Allah alone and to live with sincerity, kindness, and obedience. He spoke with wisdom and reminded people to soften their hearts.",
+     "Allah gave Isa miracles by His permission. He healed the sick, helped the blind, and brought comfort to people, always showing that all power belongs to Allah."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "📖 Truth with Courage",
+    "p": [
+     "Some people believed in Isa, but others rejected him. Even so, he kept speaking the truth with patience and dignity.",
+     "Prophet Isa's story teaches us that gentleness and courage can go together. A believer can be kind and strong at the same time."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "☁️ Raised Up by Allah",
+    "p": [
+     "Some people plotted against Isa, but Allah protected him. They did not kill him and did not crucify him; Allah raised him up to Himself (An-Nisa 4:157–158).",
+     "The Prophet Muhammad ﷺ told us that Isa will come back before the end of time (reported by Al-Bukhari and Muslim)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "بَل رَّفَعَهُ اللَّهُ إِلَيْهِ ۚ وَكَانَ اللَّهُ عَزِيزًا حَكِيمًا",
+    "en": "\"Rather, Allah raised him to Himself. And ever is Allah Exalted in Might and Wise.\"",
+    "ref": "Surah An-Nisa (4:158)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "✨",
+    "t": "<strong>Allah can do what people think is impossible.</strong> The birth of Isa was a miracle from Allah."
+   },
+   {
+    "icon": "🕊️",
+    "t": "<strong>Speak truth with mercy.</strong> Isa called people with compassion and wisdom."
+   },
+   {
+    "icon": "🤍",
+    "t": "<strong>All miracles come from Allah.</strong> Prophets are honoured servants, and Allah is the source of power."
+   },
+   {
+    "icon": "📖",
+    "t": "<strong>Follow revelation.</strong> Prophets teach people how to worship Allah correctly."
+   }
+  ],
+  "card": "Isa spoke with wisdom, healed by Allah's permission, and called people to worship Allah alone."
+ },
+ {
+  "slug": "maryam",
+  "title": "Maryam",
+  "tagline": "Worship, Purity, and a Great Miracle",
+  "emoji": "🌸",
+  "grad": "linear-gradient(135deg, #7b5ac8, #c0a8ff)",
+  "desc": "Read the story of Maryam in a simple, respectful, child-friendly Quran story format.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🕌 A Life of Worship",
+    "p": [
+     "Maryam was one of the most honoured women in the Quran. From a young age, she loved worship, purity, and remembering Allah.",
+     "She spent time in devotion and trusted Allah deeply. Whenever her guardian Zakariyya visited her, he found blessings with her and was amazed by Allah's care for her."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ۖ قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ هَٰذَا ۖ قَالَتْ هُوَ مِنْ عِندِ اللَّهِ ۖ إِنَّ اللَّهَ يَرْزُقُ مَن يَشَاءُ بِغَيْرِ حِسَابٍ",
+    "en": "\"Every time Zechariah entered upon her in the prayer chamber, he found with her provision. He said, 'O Mary, from where is this [coming] to you?' She said, 'It is from Allah. Indeed, Allah provides for whom He wills without account.'\"",
+    "ref": "Surah Aal 'Imran (3:37)"
+   },
+   {
+    "type": "section",
+    "h": "🌟 Glad Tidings from Allah",
+    "p": [
+     "Allah sent an angel to Maryam with astonishing news: she would have a son by Allah's command. Maryam was surprised, but she submitted to Allah's will.",
+     "This son would be Prophet Isa, a noble messenger. The miracle showed that Allah creates however He wills."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنَّ اللَّهَ اصْطَفَاكِ وَطَهَّرَكِ وَاصْطَفَاكِ عَلَىٰ نِسَاءِ الْعَالَمِينَ",
+    "en": "\"Indeed, Allah has chosen you, purified you, and chosen you above the women of the worlds.\"",
+    "ref": "Surah Aal 'Imran (3:42)"
+   },
+   {
+    "type": "section",
+    "h": "🌴 Strength in a Difficult Moment",
+    "p": [
+     "When baby Isa was about to be born, Maryam went to a quiet place far away and rested by the trunk of a date palm. She was worried, but Allah comforted her: a little stream was made to flow below her, and she was told, <em>\"Shake the trunk of the palm tree toward you; it will drop fresh, ripe dates on you.\"</em>",
+     "Allah protected her and honoured her. Maryam's story is full of dignity, trust, and quiet strength."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
+    "en": "\"And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.\"",
+    "ref": "Surah Maryam (19:25)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🕌",
+    "t": "<strong>Worship shapes the heart.</strong> Maryam stayed close to Allah from a young age."
+   },
+   {
+    "icon": "🌸",
+    "t": "<strong>Purity and dignity matter.</strong> Maryam is a model of sincerity and honour."
+   },
+   {
+    "icon": "💧",
+    "t": "<strong>Allah gives comfort in hard moments.</strong> He cared for Maryam when she needed strength."
+   },
+   {
+    "icon": "✨",
+    "t": "<strong>Allah's plan is perfect.</strong> Even surprising events happen by His wisdom and mercy."
+   }
+  ],
+  "card": "A story of worship, purity, and one of the most remarkable miracles in the Quran."
+ },
+ {
+  "slug": "dawud",
+  "title": "Prophet Dawud",
+  "tagline": "A Brave Prophet with a Beautiful Voice",
+  "emoji": "🎼",
+  "grad": "linear-gradient(135deg, #0f4c3a, #21a67a)",
+  "desc": "Read the story of Prophet Dawud with simple lessons about courage, justice, and praising Allah.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🛡️ Courage with Faith",
+    "p": [
+     "Long ago, the Children of Israel had a king named <strong>Talut</strong>. He led a small army of believers against a huge army led by a mighty warrior called <strong>Jalut (Goliath)</strong>.",
+     "Many soldiers were scared. But the true believers said: <em>\"How many a small group has defeated a big group by Allah's permission! And Allah is with those who are patient.\"</em> (Al-Baqarah 2:249)",
+     "In that army was a young man named <strong>Dawud</strong>. His heart was full of trust in Allah. By Allah's permission, Dawud defeated Jalut, and the believers won! (Al-Baqarah 2:251)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "كَم مِّن فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ ۗ وَاللَّهُ مَعَ الصَّابِرِينَ",
+    "en": "\"How many a small company has overcome a large company by permission of Allah. And Allah is with the patient.\"",
+    "ref": "Surah Al-Baqarah (2:249)"
+   },
+   {
+    "type": "section",
+    "h": "👑 A Prophet and a King",
+    "p": [
+     "Allah gave Dawud kingship, wisdom, and prophethood, and taught him from His knowledge. Allah also gave him a holy book called the <strong>Zabur (Psalms)</strong>.",
+     "Dawud was a fair judge who listened carefully to both sides before deciding. He also worked with his own hands. The Prophet Muhammad ﷺ said that Dawud used to eat from what he earned with his own hands (reported by Al-Bukhari)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَآتَيْنَا دَاوُودَ زَبُورًا",
+    "en": "\"And We gave Dawud the Zabur.\"",
+    "ref": "Surah An-Nisa (4:163)"
+   },
+   {
+    "type": "section",
+    "h": "🎵 Mountains and Birds Praised with Him",
+    "p": [
+     "Dawud loved remembering Allah. When he glorified Allah, Allah made the mountains and the birds glorify Allah together with him!",
+     "Allah also made iron soft in Dawud's hands, and taught him to make strong, well-fitted armour to protect people (Saba' 34:10–11).",
+     "Dawud worshipped Allah a lot. The Prophet ﷺ said the most beloved fasting to Allah is the fasting of Dawud: he fasted one day and ate the next (reported by Al-Bukhari and Muslim)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَلَقَدْ آتَيْنَا دَاوُودَ مِنَّا فَضْلًا ۖ يَا جِبَالُ أَوِّبِي مَعَهُ وَالطَّيْرَ ۖ وَأَلَنَّا لَهُ الْحَدِيدَ",
+    "en": "\"And We certainly gave David from Us bounty. [We said], 'O mountains, repeat [Our] praises with him, and the birds [as well].' And We made iron soft for him.\"",
+    "ref": "Surah Saba' (34:10)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "💪",
+    "t": "<strong>True courage comes from trusting Allah.</strong> A small group with faith can beat a big group by Allah's permission."
+   },
+   {
+    "icon": "⚖️",
+    "t": "<strong>Be fair.</strong> Dawud judged with justice and listened to both sides."
+   },
+   {
+    "icon": "🛠️",
+    "t": "<strong>Work hard with your own hands.</strong> Even as a king, Dawud earned his own living."
+   },
+   {
+    "icon": "🎼",
+    "t": "<strong>Use your gifts for good.</strong> Dawud used his beautiful voice to praise Allah."
+   }
+  ],
+  "card": "A brave prophet and wise king who praised Allah with a beautiful voice."
+ },
+ {
+  "slug": "salih",
+  "title": "Prophet Salih",
+  "tagline": "The She-Camel Sign",
+  "emoji": "🐪",
+  "grad": "linear-gradient(135deg, #7a4d10, #d9a441)",
+  "desc": "Read the story of Prophet Salih and the she-camel sign with simple lessons for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🏜️ Homes Carved in the Mountains",
+    "p": [
+     "After the people of 'Aad came the people of <strong>Thamud</strong>. Allah gave them wonderful skills: they built palaces on the plains and carved houses right into the mountains (Al-A'raf 7:74).",
+     "But they forgot to thank Allah, and they worshipped idols. So Allah sent them one of their own people, <strong>Prophet Salih</strong>, to say: <em>\"O my people, worship Allah. You have no god other than Him.\"</em>"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
+    "en": "\"This is the she-camel of Allah, a sign for you.\"",
+    "ref": "Surah Al-A'raf (7:73)"
+   },
+   {
+    "type": "section",
+    "h": "🐪 The She-Camel Sign",
+    "p": [
+     "The people asked Salih for a sign. Allah sent them a special <strong>she-camel</strong> as a clear sign.",
+     "Salih told them: the camel will drink from the well on one day, and you will drink on the next day. <em>\"Do not touch her with harm.\"</em> (Ash-Shu'ara 26:155–156)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "قَالَ هَٰذِهِ نَاقَةٌ لَّهَا شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَّعْلُومٍ",
+    "en": "\"This is a she-camel. For her is a [time of] drink, and for you is a [time of] drink, [each] on a known day.\"",
+    "ref": "Surah Ash-Shu'ara (26:155)"
+   },
+   {
+    "type": "section",
+    "h": "⚠️ A Warning Ignored",
+    "p": [
+     "Sadly, the proud leaders did not like the sign. Some of them harmed the camel and killed her, and then they mocked Salih (Al-A'raf 7:77).",
+     "Salih warned them that punishment would come in three days. Allah saved Salih and the believers, and the people who refused were destroyed (Hud 11:65–67). Salih said sadly that he had given them good advice, but they did not like good advisers (Al-A'raf 7:79)."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🐪",
+    "t": "<strong>Respect Allah's signs.</strong> Do not mock what Allah has made important."
+   },
+   {
+    "icon": "🐾",
+    "t": "<strong>Be kind to animals.</strong> Islam teaches mercy to every living creature."
+   },
+   {
+    "icon": "🌱",
+    "t": "<strong>Thank Allah for your talents.</strong> Skills and strength are gifts and tests from Allah."
+   },
+   {
+    "icon": "👂",
+    "t": "<strong>Love good advice.</strong> People who give us good advice really care about us."
+   }
+  ],
+  "card": "The people of Thamud saw the she-camel sign and were warned to be just."
+ },
+ {
+  "slug": "hud",
+  "title": "Prophet Hud",
+  "tagline": "Strength Belongs to Allah",
+  "emoji": "🌪️",
+  "grad": "linear-gradient(135deg, #1c3550, #2980b9)",
+  "desc": "Read the story of Prophet Hud and the people of Aad with simple lessons about humility.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🏛️ The People of 'Aad",
+    "p": [
+     "Long ago lived the people of <strong>'Aad</strong>. Allah made them big and strong, and they built tall buildings with great pillars (Al-Fajr 89:6–8).",
+     "But they became proud. They said, <em>\"Who is stronger than us?\"</em> They forgot that Allah, who created them, is far stronger (Fussilat 41:15).",
+     "So Allah sent them their brother, <strong>Prophet Hud</strong>, to call them to worship Allah alone."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "فَاتَّقُوا اللَّهَ وَأَطِيعُونِ",
+    "en": "\"So fear Allah and obey me.\"",
+    "ref": "Surah Ash-Shu'ara (26:131)"
+   },
+   {
+    "type": "section",
+    "h": "🌧️ Hud's Kind Advice",
+    "p": [
+     "Hud told his people that if they asked Allah for forgiveness, Allah would send them plenty of rain and add even more strength to their strength.",
+     "But most of them mocked him and said, <em>\"We will not leave our gods just because you say so!\"</em> Hud replied that he trusted Allah, his Lord and theirs (Hud 11:53–56)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَيَا قَوْمِ اسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُوا إِلَيْهِ يُرْسِلِ السَّمَاءَ عَلَيْكُم مِّدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ وَلَا تَتَوَلَّوْا مُجْرِمِينَ",
+    "en": "\"And O my people, ask forgiveness of your Lord and then repent to Him. He will send [rain from] the sky upon you in showers and increase you in strength [added] to your strength. And do not turn away, [being] criminals.\"",
+    "ref": "Surah Hud (11:52)"
+   },
+   {
+    "type": "section",
+    "h": "🌪️ The Cloud That Was Not Rain",
+    "p": [
+     "One day, the people saw a big cloud coming toward their valleys. They were happy and said, <em>\"This cloud will bring us rain!\"</em> But it was not rain. It was a fierce wind, the punishment they had been warned about (Al-Ahqaf 46:24).",
+     "The wind blew for seven nights and eight days (Al-Haqqah 69:7). Allah saved Hud and the believers with His mercy (Hud 11:58), and the proud people learned that no one is stronger than Allah."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤲",
+    "t": "<strong>Be humble.</strong> Every strength and blessing comes from Allah."
+   },
+   {
+    "icon": "🌧️",
+    "t": "<strong>Saying \"Astaghfirullah\" brings blessings.</strong> Hud taught that asking forgiveness brings rain and strength."
+   },
+   {
+    "icon": "🧭",
+    "t": "<strong>Listen to good advice.</strong> A warning can be a mercy."
+   }
+  ],
+  "card": "Hud reminded the powerful people of Aad that strength belongs to Allah."
+ },
+ {
+  "slug": "shuayb",
+  "title": "Prophet Shuayb",
+  "tagline": "Honesty in Every Deal",
+  "emoji": "⚖️",
+  "grad": "linear-gradient(135deg, #07594f, #1abc9c)",
+  "desc": "Read the story of Prophet Shuayb with simple lessons about honesty, fairness, and trade.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🛒 A Marketplace Problem",
+    "p": [
+     "Prophet <strong>Shuayb</strong> was sent to the people of <strong>Madyan</strong>. Many of them cheated in buying and selling: when they weighed things for others, they gave a little less than they should.",
+     "Shuayb said: <em>\"O my people, give full measure and weight with fairness, and do not take away from people what belongs to them.\"</em> (Hud 11:85)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "أَوْفُوا الْكَيْلَ وَلَا تَكُونُوا مِنَ الْمُخْسِرِينَ",
+    "en": "\"Give full measure and do not be of those who cause loss.\"",
+    "ref": "Surah Ash-Shu'ara (26:181)"
+   },
+   {
+    "type": "section",
+    "h": "⚖️ Fairness is Worship",
+    "p": [
+     "Shuayb taught that being honest is part of worshipping Allah. He said he only wanted to make things better as much as he could, and then said these beautiful words:",
+     "<em>\"My success is only through Allah. In Him I trust, and to Him I turn.\"</em> (Hud 11:88)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+    "en": "\"And my success is not but through Allah. Upon Him I have relied, and to Him I return.\"",
+    "ref": "Surah Hud (11:88)"
+   },
+   {
+    "type": "section",
+    "h": "🏚️ The End of the Story",
+    "p": [
+     "Many people mocked Shuayb and even threatened to throw him out of their town. Shuayb stayed patient and kept giving good advice.",
+     "In the end, Allah saved Shuayb and the believers with His mercy, and the people who refused to stop cheating were punished (Hud 11:94)."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "✅",
+    "t": "<strong>Never cheat.</strong> Allah loves honesty, in small things and big things."
+   },
+   {
+    "icon": "⚖️",
+    "t": "<strong>Give people their rights.</strong> Fairness makes families and towns safe."
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>Success comes from Allah.</strong> Do your best and trust Him, like Shuayb."
+   }
+  ],
+  "card": "A story about honesty, fair trade, and giving people their rights."
+ },
+ {
+  "slug": "luqman",
+  "title": "Luqman the Wise",
+  "tagline": "Gentle Advice for a Beautiful Heart",
+  "emoji": "🧠",
+  "grad": "linear-gradient(135deg, #5a3f00, #f1c40f)",
+  "desc": "Read the story of Luqman the Wise with simple lessons about worship, parents, and manners.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "💛 A Wise Father",
+    "p": [
+     "Luqman was known for wisdom. He gave his son advice with love, not anger, because good advice is easier to accept when it is gentle.",
+     "His first advice was the most important: worship Allah alone and never place anything beside Him."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ",
+    "en": "\"O my son, do not associate anything with Allah.\"",
+    "ref": "Surah Luqman (31:13)"
+   },
+   {
+    "type": "section",
+    "h": "🌱 Advice for Life",
+    "p": [
+     "Luqman taught his son to pray, to tell others to do good and stay away from bad, to be patient, to avoid arrogance, to walk humbly, and to speak with a calm voice (Luqman 31:17–19).",
+     "In the middle of Luqman's advice, Allah Himself reminds us to be grateful to Him and to our parents, especially our mothers, who carried us with great effort (Luqman 31:14). These lessons are gifts for every family."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🌱 Even a Tiny Seed",
+    "p": [
+     "Luqman also taught his son that Allah knows everything, even the smallest thing. Even if a good or bad deed were as small as a mustard seed, hidden inside a rock, up in the skies, or deep in the earth, Allah would bring it out!"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "يَا بُنَيَّ إِنَّهَا إِن تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُن فِي صَخْرَةٍ أَوْ فِي السَّمَاوَاتِ أَوْ فِي الْأَرْضِ يَأْتِ بِهَا اللَّهُ ۚ إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ",
+    "en": "\"O my son, indeed if it [i.e., a wrong] should be the weight of a mustard seed and should be within a rock or [anywhere] in the heavens or in the earth, Allah will bring it forth. Indeed, Allah is Subtle and Aware.\"",
+    "ref": "Surah Luqman (31:16)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "☝️",
+    "t": "<strong>Worship Allah alone.</strong> Tawheed is the first lesson."
+   },
+   {
+    "icon": "👨‍👩‍👧",
+    "t": "<strong>Honor your parents.</strong> Gratitude begins at home."
+   },
+   {
+    "icon": "🌱",
+    "t": "<strong>Allah sees even the smallest deed.</strong> So every little kindness counts!"
+   },
+   {
+    "icon": "🤫",
+    "t": "<strong>Speak gently.</strong> A calm voice is beautiful."
+   }
+  ],
+  "card": "Gentle advice about worship, parents, prayer, humility, and good manners."
+ },
+ {
+  "slug": "dhulqarnayn",
+  "title": "Dhul-Qarnayn",
+  "tagline": "A Just Journey Across the Earth",
+  "emoji": "🧱",
+  "grad": "linear-gradient(135deg, #13233a, #3f6f9f)",
+  "desc": "Read the story of Dhul-Qarnayn with simple lessons about justice, teamwork, and thanking Allah.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🧭 A Leader with Justice",
+    "p": [
+     "Allah tells us about a great leader called <strong>Dhul-Qarnayn</strong>. Allah gave him power on the earth and the means to do great things.",
+     "He travelled far to the west, where the sun seemed to set into a dark, muddy spring, and then far to the east. Wherever he went, he was fair: he was kind to those who did good and stopped those who did wrong (Al-Kahf 18:86–88)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَاهُ مِن كُلِّ شَيْءٍ سَبَبًا",
+    "en": "\"Indeed, We established him upon the earth, and We gave him from everything a way [i.e., means].\"",
+    "ref": "Surah Al-Kahf (18:84)"
+   },
+   {
+    "type": "section",
+    "h": "🧱 Building the Great Wall",
+    "p": [
+     "Then he reached a place between two mountains. The people there could hardly understand his language. They asked him for help against <strong>Ya'juj and Ma'juj</strong>, who were causing great harm, and offered to pay him.",
+     "Dhul-Qarnayn said: <em>\"What my Lord has given me is better. Just help me with your strength.\"</em> (Al-Kahf 18:95)",
+     "Together they piled up huge blocks of iron between the two mountains, blew on them until they glowed like fire, and poured melted copper over them. The barrier was so strong that Ya'juj and Ma'juj could not climb over it or dig through it (Al-Kahf 18:96–97)."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🤲 \"This Is a Mercy from My Lord\"",
+    "p": [
+     "When it was finished, Dhul-Qarnayn did not boast. He said it was a mercy from Allah."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "هَٰذَا رَحْمَةٌ مِّن رَّبِّي",
+    "en": "\"This is a mercy from my Lord.\"",
+    "ref": "Surah Al-Kahf (18:98)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤝",
+    "t": "<strong>Help people.</strong> Strength is best when it protects others."
+   },
+   {
+    "icon": "🧱",
+    "t": "<strong>Teamwork matters.</strong> Big problems need patient work together."
+   },
+   {
+    "icon": "🙅",
+    "t": "<strong>Help for Allah's sake.</strong> He refused payment because Allah had given him better."
+   },
+   {
+    "icon": "🤲",
+    "t": "<strong>Thank Allah.</strong> Never take full credit for blessings."
+   }
+  ],
+  "card": "A just traveler helped people build a strong barrier and thanked Allah."
+ },
+ {
+  "slug": "zakariya",
+  "title": "Prophet Zakariya & Baby Yahya",
+  "tagline": "A Quiet Du'a That Allah Answered",
+  "emoji": "🌙",
+  "grad": "linear-gradient(135deg, #1d4e5f, #3aa6a0)",
+  "card": "An old prophet made a secret du'a, and Allah gave him a wonderful son.",
+  "desc": "The story of Prophet Zakariya's du'a and the birth of Prophet Yahya, told for kids with Quran verses.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🕌 A Prophet Who Loved to Pray",
+    "p": [
+     "Prophet <strong>Zakariya</strong> was a kind and old prophet who looked after young Maryam in the place of prayer. Every time he visited her, he found fresh food with her, and she would say, <em>\"It is from Allah.\"</em>",
+     "Zakariya and his wife were very old, and they had no children. His bones were weak and his hair was white. But his heart was full of hope in Allah."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🤲 A Secret Du'a",
+    "p": [
+     "One night, Zakariya called out to Allah in a quiet, secret voice. He said: <em>\"My Lord, my bones have become weak and my hair is white, but I have never been disappointed when I call on You, my Lord.\"</em> (Maryam 19:3–4)",
+     "He asked Allah for a good child who would carry on worshipping Allah and guiding people."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَزَكَرِيَّا إِذْ نَادَىٰ رَبَّهُ رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+    "en": "\"And [mention] Zechariah, when he called to his Lord, 'My Lord, do not leave me alone [with no heir], while You are the best of inheritors.'\"",
+    "ref": "Surah Al-Anbiya (21:89)"
+   },
+   {
+    "type": "section",
+    "h": "👶 Wonderful News!",
+    "p": [
+     "Allah answered him! The angels called to Zakariya while he was standing in prayer and gave him good news of a son named <strong>Yahya (John)</strong>. No one had been given that name before (Maryam 19:7).",
+     "Zakariya was amazed: \"How can I have a son when I am so old?\" Allah told him that this is easy for Allah, who created him when he was nothing (Maryam 19:9).",
+     "As a sign, Zakariya could not speak to people for three nights, even though he was healthy. He could only make signs to them to glorify Allah morning and evening (Maryam 19:10–11)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "يَا زَكَرِيَّا إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَىٰ لَمْ نَجْعَل لَّهُ مِن قَبْلُ سَمِيًّا",
+    "en": "\"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\"",
+    "ref": "Surah Maryam (19:7)"
+   },
+   {
+    "type": "section",
+    "h": "📖 Yahya Grows Up",
+    "p": [
+     "Yahya grew up to be a prophet. Allah gave him wisdom while he was still young. He was gentle, pure, and kind to his parents, and he was never rude or disobedient (Maryam 19:12–14)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَبَرًّا بِوَالِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+    "en": "\"And dutiful to his parents, and he was not a disobedient tyrant.\"",
+    "ref": "Surah Maryam (19:14)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤲",
+    "t": "<strong>Never stop making du'a.</strong> Zakariya was very old, but he never lost hope in Allah."
+   },
+   {
+    "icon": "🤫",
+    "t": "<strong>Talk to Allah anytime.</strong> Even a quiet, secret du'a is heard by Allah."
+   },
+   {
+    "icon": "💛",
+    "t": "<strong>Be kind to your parents.</strong> Allah praised Yahya for being good to his parents."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة النبي زكريا ويحيى",
+   "summaryEn": "Zakariya made a quiet du'a in his old age, and Allah gave him a son, Prophet Yahya.",
+   "storyAr": [
+    "كان زكريا عليه السلام نبيا كبيرا في السن، وكان يرعى مريم في المحراب.",
+    "دعا ربه دعاء خفيا أن يرزقه ولدا صالحا، مع أنه كان شيخا كبيرا وامرأته لا تلد.",
+    "فبشره الله بغلام اسمه يحيى، وجعل يحيى نبيا رحيما بارا بوالديه."
+   ],
+   "lessonAr": "نتعلم ألا نيأس من الدعاء، وأن الله قريب يسمع من يناديه."
+  }
+ },
+ {
+  "slug": "khidr",
+  "title": "Prophet Musa & Al-Khidr",
+  "tagline": "Allah's Wisdom Is Bigger Than What We See",
+  "emoji": "⛵",
+  "grad": "linear-gradient(135deg, #0b4f6c, #20a4c4)",
+  "card": "Musa travelled to learn from a wise servant of Allah and discovered hidden wisdom.",
+  "desc": "The story of Prophet Musa and Al-Khidr from Surah Al-Kahf, told for kids with Quran verses.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🐟 A Journey to Learn",
+    "p": [
+     "Prophet <strong>Musa</strong> once learned that Allah had a servant with special knowledge. Musa wanted to learn from him, so he set off on a journey with a young helper, carrying a fish for food.",
+     "Allah told Musa that he would find this servant where the two seas meet. When the fish came back to life and slipped into the sea, that was the sign! (Al-Kahf 18:60–64) There, Musa met the wise servant of Allah, known as <strong>Al-Khidr</strong>."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🙋 \"May I Follow You?\"",
+    "p": [
+     "Musa asked very politely if he could follow Al-Khidr and learn from him. Al-Khidr said, <em>\"You will not be able to be patient with me.\"</em> But Musa promised to be patient, if Allah willed."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "قَالَ لَهُ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا",
+    "en": "\"Moses said to him, 'May I follow you on [the condition] that you teach me from what you have been taught of sound judgement?'\"",
+    "ref": "Surah Al-Kahf (18:66)"
+   },
+   {
+    "type": "verse",
+    "ar": "قَالَ سَتَجِدُنِي إِن شَاءَ اللَّهُ صَابِرًا وَلَا أَعْصِي لَكَ أَمْرًا",
+    "en": "\"[Moses] said, 'You will find me, if Allah wills, patient, and I will not disobey you in [any] order.'\"",
+    "ref": "Surah Al-Kahf (18:69)"
+   },
+   {
+    "type": "section",
+    "h": "⛵ The Hole in the Boat",
+    "p": [
+     "They got onto a boat, and the kind sailors let them ride for free. But Al-Khidr made a hole in the boat! Musa was shocked: <em>\"Did you make a hole to drown its people?\"</em> Al-Khidr reminded him of his promise to be patient.",
+     "Later, Al-Khidr did something else that seemed terrible to Musa, and Musa could not stay quiet again."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🧱 The Falling Wall",
+    "p": [
+     "Then they came to a town where the people would not even give them food. But Al-Khidr found a wall that was about to fall down, and he fixed it for free! Musa said, <em>\"You could have asked them for payment!\"</em>",
+     "Al-Khidr said that it was time for them to part, and he explained everything:"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "💡 The Hidden Wisdom",
+    "p": [
+     "<strong>The boat</strong> belonged to poor workers. A king was taking every good boat by force, so the small hole made it look damaged and saved it for them!",
+     "Al-Khidr explained that the second event also had a hidden wisdom from Allah, to protect a righteous family.",
+     "<strong>The wall</strong> belonged to two orphan boys. Their father had been a good man, and a treasure for them was hidden under it. Allah wanted the treasure to stay safe until the boys grew up. And Al-Khidr said: <em>\"I did not do it on my own; it was by Allah's command.\"</em> (Al-Kahf 18:79–82)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "رَحْمَةً مِّن رَّبِّكَ ۚ وَمَا فَعَلْتُهُ عَنْ أَمْرِي ۚ ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًا",
+    "en": "\"...as a mercy from your Lord. And I did it not of my own accord. That is the interpretation of that about which you could not have patience.\"",
+    "ref": "Surah Al-Kahf (18:82)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🎓",
+    "t": "<strong>Always keep learning.</strong> Even a great prophet like Musa travelled to learn more."
+   },
+   {
+    "icon": "🙏",
+    "t": "<strong>Ask politely.</strong> Musa asked his teacher with good manners."
+   },
+   {
+    "icon": "💡",
+    "t": "<strong>Allah's plan has hidden wisdom.</strong> Something that looks bad may be protecting us."
+   },
+   {
+    "icon": "👨‍👦",
+    "t": "<strong>Good parents bless their children.</strong> The orphans' treasure was protected because their father was righteous."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة موسى والخضر",
+   "summaryEn": "Musa travelled to learn from Al-Khidr and saw that Allah's wisdom is greater than what we see.",
+   "storyAr": [
+    "خرج موسى عليه السلام في رحلة ليتعلم من عبد صالح آتاه الله علما، وهو الخضر.",
+    "خرق الخضر السفينة، وأقام الجدار، فتعجب موسى ولم يصبر على السؤال.",
+    "ثم أخبره الخضر أن السفينة كانت لمساكين، وأن الجدار كان فوق كنز ليتيمين، وأن ذلك كله رحمة من الله."
+   ],
+   "lessonAr": "نتعلم طلب العلم بأدب، وأن لله حكمة في كل ما يقدّر."
+  }
+ },
+ {
+  "slug": "elephant",
+  "title": "The Army of the Elephant",
+  "tagline": "Allah Protects His House",
+  "emoji": "🐘",
+  "grad": "linear-gradient(135deg, #5b3a1a, #c98b3a)",
+  "card": "A huge army with an elephant marched to destroy the Ka'bah, and Allah sent flocks of birds.",
+  "desc": "The story of the Army of the Elephant from Surah Al-Fil, told for kids with the full surah.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🕋 A Plan Against the Ka'bah",
+    "p": [
+     "The books of Seerah (the life story of the Prophet ﷺ) tell us that just before Prophet Muhammad ﷺ was born, a ruler in Yemen named <strong>Abraha</strong> was jealous that people travelled to Makkah to visit the Ka'bah.",
+     "He built his own big church and wanted everyone to go there instead. When they would not, he gathered a huge army with a giant <strong>elephant</strong> and marched toward Makkah to destroy the Ka'bah."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🐘 The Elephant Will Not Move",
+    "p": [
+     "The people of Makkah were not strong enough to fight such an army. Abdul-Muttalib, the grandfather of Prophet Muhammad ﷺ, said that the House has a Lord who will protect it.",
+     "When the army came near Makkah, the elephant knelt down and would not walk toward the Ka'bah, no matter what the soldiers did. But when they turned it in another direction, it would walk!"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🐦 Flocks of Birds",
+    "p": [
+     "Then Allah sent flocks of birds, wave after wave. Each bird carried small stones of baked clay and dropped them on the army. The great army was ruined, like dry leaves that had been eaten (Al-Fil 105:3–5).",
+     "Allah protected His House. That year became known as the <strong>Year of the Elephant</strong>, and it was the year Prophet Muhammad ﷺ was born."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ",
+    "en": "\"Have you not considered how your Lord dealt with the companions of the elephant? Did He not make their plan into misguidance? And He sent against them birds in flocks, striking them with stones of hard clay, and He made them like eaten straw.\"",
+    "ref": "Surah Al-Fil (105:1–5)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🕋",
+    "t": "<strong>Allah protects what He loves.</strong> No army could harm the Ka'bah."
+   },
+   {
+    "icon": "🐦",
+    "t": "<strong>Allah's soldiers can be small.</strong> Little birds defeated a giant army!"
+   },
+   {
+    "icon": "😤",
+    "t": "<strong>Jealousy leads to bad plans.</strong> Abraha's jealousy made him do something terrible."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة أصحاب الفيل",
+   "summaryEn": "Abraha marched with an elephant to destroy the Ka'bah, and Allah sent flocks of birds to protect His House.",
+   "storyAr": [
+    "أراد أبرهة أن يهدم الكعبة، فجاء بجيش عظيم معه فيل كبير.",
+    "برك الفيل ولم يتقدم نحو الكعبة، ثم أرسل الله طيرا أبابيل.",
+    "رمت الطير الجيش بحجارة من سجيل، فحفظ الله بيته، وولد النبي ﷺ في ذلك العام."
+   ],
+   "lessonAr": "نتعلم أن الله يحمي بيته، وأن قوة الله فوق كل قوة."
+  }
+ },
+ {
+  "slug": "garden",
+  "title": "The Owners of the Garden",
+  "tagline": "Sharing Brings Barakah",
+  "emoji": "🍇",
+  "grad": "linear-gradient(135deg, #2d5a27, #7cb342)",
+  "card": "Some brothers planned not to share their fruit with the poor, and woke up to a big surprise.",
+  "desc": "The story of the owners of the garden from Surah Al-Qalam, told for kids with Quran verses.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🍇 A Beautiful Garden",
+    "p": [
+     "Allah tells us about some brothers who owned a beautiful garden full of fruit. (The scholars of tafsir say their good father used to share the harvest with poor people.)",
+     "But the brothers made a selfish plan. They promised each other to pick all the fruit very early in the morning, before any poor person could come. They did not even say \"In sha Allah\" (Al-Qalam 68:17–18)."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِنَّا بَلَوْنَاهُمْ كَمَا بَلَوْنَا أَصْحَابَ الْجَنَّةِ إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا مُصْبِحِينَ",
+    "en": "\"Indeed, We have tried them as We tried the companions of the garden, when they swore to cut its fruit in the [early] morning.\"",
+    "ref": "Surah Al-Qalam (68:17)"
+   },
+   {
+    "type": "section",
+    "h": "🔥 A Night-Time Surprise",
+    "p": [
+     "While they were sleeping, something came from Allah to the garden at night. By morning, the garden was burnt and black (Al-Qalam 68:19–20).",
+     "Early in the morning, the brothers whispered to each other, \"No poor person must come in today!\" and hurried to the garden."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "😢 \"We Were Wrong!\"",
+    "p": [
+     "When they saw the garden, they thought, \"We must be lost!\" Then they understood: <em>\"No, we have lost everything!\"</em> (Al-Qalam 68:26–27)",
+     "The best of them reminded the others that he had told them to remember Allah. They felt sorry, blamed themselves, and said, <em>\"Glory be to our Lord! We were wrong.\"</em> Then they turned to Allah with hope."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "عَسَىٰ رَبُّنَا أَن يُبْدِلَنَا خَيْرًا مِّنْهَا إِنَّا إِلَىٰ رَبِّنَا رَاغِبُونَ",
+    "en": "\"Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous.\"",
+    "ref": "Surah Al-Qalam (68:32)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤝",
+    "t": "<strong>Share with others.</strong> Giving to the poor brings barakah (blessing)."
+   },
+   {
+    "icon": "🙏",
+    "t": "<strong>Say \"In sha Allah\".</strong> Our plans only happen if Allah wills."
+   },
+   {
+    "icon": "💚",
+    "t": "<strong>When you make a mistake, turn back to Allah.</strong> The brothers repented and hoped for something better."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة أصحاب الجنة",
+   "summaryEn": "Brothers planned not to share their harvest with the poor, lost their garden, and then repented to Allah.",
+   "storyAr": [
+    "كان لإخوة بستان جميل، فاتفقوا أن يقطفوا ثماره في الصباح الباكر حتى لا يأتيهم مسكين.",
+    "فطاف على البستان أمر من الله وهم نائمون، فأصبح محترقا.",
+    "فلما رأوه عرفوا خطأهم، وقالوا: سبحان ربنا إنا كنا ظالمين، ورجوا من الله خيرا منه."
+   ],
+   "lessonAr": "نتعلم أن الصدقة بركة، وأن نقول إن شاء الله، وأن نتوب إذا أخطأنا."
+  }
+ },
+ {
+  "slug": "two-gardens",
+  "title": "The Man with Two Gardens",
+  "tagline": "Say: Ma sha Allah!",
+  "emoji": "🌳",
+  "grad": "linear-gradient(135deg, #1e5631, #a4de02)",
+  "card": "A rich man forgot to thank Allah for his two gardens, while his friend gave him good advice.",
+  "desc": "The story of the man with two gardens from Surah Al-Kahf, told for kids with Quran verses.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌳 Two Wonderful Gardens",
+    "p": [
+     "Allah gives us an example of two men. Allah gave one of them two beautiful gardens of grapevines, surrounded by date palms, with crops in between and a river flowing through the middle (Al-Kahf 18:32–33).",
+     "Every tree gave lots of fruit. The man had so much!"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "😏 Proud Words",
+    "p": [
+     "But the man became proud. He said to his friend, <em>\"I have more money than you, and more people on my side.\"</em>",
+     "Walking in his garden, he said, <em>\"I don't think this will ever be destroyed.\"</em> He even doubted that the Day of Judgement would come (Al-Kahf 18:34–36)."
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🤲 A Friend's Good Advice",
+    "p": [
+     "His friend, who had less money but a lot of faith, gave him kind advice. He reminded him that Allah created him from dust, and said: when you entered your garden, why didn't you say <strong>\"Ma sha Allah, la quwwata illa billah\"</strong>, \"This is what Allah willed; there is no power except with Allah\"?"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "وَلَوْلَا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "en": "\"And why did you, when you entered your garden, not say, 'What Allah willed [has occurred]; there is no power except in Allah'?\"",
+    "ref": "Surah Al-Kahf (18:39)"
+   },
+   {
+    "type": "section",
+    "h": "💨 Everything Was Gone",
+    "p": [
+     "Then the man's fruit was destroyed. He stood wringing his hands over everything he had spent on it, with its vines fallen down, and said, <em>\"I wish I had not put anything as a partner with my Lord!\"</em> (Al-Kahf 18:42)",
+     "Allah reminds us that money and children are the decoration of this life, but good deeds that last are better with Allah."
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا ۖ وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا",
+    "en": "\"Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.\"",
+    "ref": "Surah Al-Kahf (18:46)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🌸",
+    "t": "<strong>Say \"Ma sha Allah\".</strong> When you see something nice, remember that it comes from Allah."
+   },
+   {
+    "icon": "🙅",
+    "t": "<strong>Don't show off.</strong> Having more things does not make anyone better."
+   },
+   {
+    "icon": "🌟",
+    "t": "<strong>Good deeds last forever.</strong> Money can disappear, but good deeds stay with Allah."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة صاحب الجنتين",
+   "summaryEn": "A rich man forgot to thank Allah for his two gardens, and his faithful friend reminded him to say Ma sha Allah.",
+   "storyAr": [
+    "أعطى الله رجلا جنتين من أعناب ونخيل يجري بينهما نهر.",
+    "فتكبر على صاحبه، فنصحه صاحبه أن يقول: ما شاء الله لا قوة إلا بالله.",
+    "فأُحيط بثمره، فندم وتمنى أنه لم يشرك بربه أحدا."
+   ],
+   "lessonAr": "نتعلم أن نشكر الله على النعم، وأن الباقيات الصالحات خير من المال."
+  }
+ },
+ {
+  "slug": "hundred-years",
+  "title": "The Man Who Slept 100 Years",
+  "tagline": "Allah Can Bring Things Back to Life",
+  "emoji": "🫏",
+  "grad": "linear-gradient(135deg, #4a3b2a, #b08d57)",
+  "card": "A man wondered how Allah brings the dead back to life, and Allah showed him with his own donkey.",
+  "desc": "The story of the man and his donkey from Surah Al-Baqarah (2:259), told for kids.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🏚️ An Empty Town",
+    "p": [
+     "Allah tells us about a man who passed by a town that was completely ruined. Its walls and roofs had fallen down, and nobody lived there anymore.",
+     "The man wondered: <em>\"How will Allah bring this back to life after it has died?\"</em>"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "😴 One Hundred Years",
+    "p": [
+     "So Allah caused the man to die for <strong>one hundred years</strong>, and then brought him back to life!",
+     "Allah asked him, \"How long did you stay?\" The man answered, \"A day, or part of a day.\" He had no idea!"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "🫏 Look at Your Donkey!",
+    "p": [
+     "Allah told him: you stayed one hundred years. Look at your food and drink: they have not gone bad at all! Now look at your donkey.",
+     "The donkey had become just bones. Then, right before his eyes, Allah put the bones together and covered them with flesh, and the donkey came back to life!",
+     "When the man saw this clearly, he said: <em>\"I know that Allah has power over all things.\"</em>"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "قَالَ أَعْلَمُ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+    "en": "\"...he said, 'I know that Allah is over all things competent.'\"",
+    "ref": "Surah Al-Baqarah (2:259)"
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🌱",
+    "t": "<strong>Allah can do anything.</strong> He gives life and brings back to life."
+   },
+   {
+    "icon": "🕰️",
+    "t": "<strong>Time belongs to Allah.</strong> One hundred years felt like one day to the man."
+   },
+   {
+    "icon": "🔍",
+    "t": "<strong>Look at Allah's signs.</strong> The world around us shows Allah's power."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة الذي مر على قرية",
+   "summaryEn": "A man wondered how Allah revives the dead; Allah made him die for 100 years and showed him his donkey brought back to life.",
+   "storyAr": [
+    "مر رجل على قرية خاوية فقال: كيف يحيي الله هذه بعد موتها؟",
+    "فأماته الله مئة عام ثم بعثه، وكان طعامه وشرابه لم يتغير.",
+    "ثم رأى حماره يعود إلى الحياة أمام عينيه، فقال: أعلم أن الله على كل شيء قدير."
+   ],
+   "lessonAr": "نتعلم أن الله قادر على كل شيء، وأنه يحيي الموتى."
+  }
+ },
+ {
+  "slug": "hijrah",
+  "title": "The Hijrah: Allah Is With Us",
+  "tagline": "The Journey of Prophet Muhammad ﷺ",
+  "emoji": "🌄",
+  "grad": "linear-gradient(135deg, #3b2c5e, #d98c5f)",
+  "card": "Prophet Muhammad ﷺ and Abu Bakr hid in a cave on their way to Madinah, trusting Allah.",
+  "desc": "The story of the Hijrah and the cave of Thawr for kids, with Surah At-Tawbah 9:40.",
+  "blocks": [
+   {
+    "type": "section",
+    "h": "🌙 Leaving Makkah",
+    "p": [
+     "In Makkah, the leaders of Quraysh were hurting the Muslims and planned to harm Prophet Muhammad ﷺ. So Allah gave him permission to move to the city of <strong>Madinah</strong>, where the believers were waiting for him.",
+     "He travelled with his best friend, <strong>Abu Bakr</strong>. This journey is called the <strong>Hijrah</strong>, and the Islamic calendar starts from it!"
+    ]
+   },
+   {
+    "type": "section",
+    "h": "⛰️ Hiding in the Cave",
+    "p": [
+     "The two friends hid in a small cave on a mountain called <strong>Thawr</strong>. The enemies searched everywhere and came right up to the cave! Abu Bakr could see their feet.",
+     "Abu Bakr whispered, \"If one of them looks down at his feet, he will see us!\" The Prophet ﷺ answered calmly: <em>\"What do you think of two, when Allah is the third of them?\"</em> (reported by Al-Bukhari and Muslim)"
+    ]
+   },
+   {
+    "type": "verse",
+    "ar": "إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+    "en": "\"...when they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.'\"",
+    "ref": "Surah At-Tawbah (9:40)"
+   },
+   {
+    "type": "section",
+    "h": "🌴 Welcome to Madinah!",
+    "p": [
+     "Allah protected them, and the enemies went away. After a few days, they continued the long journey through the desert.",
+     "When they reached Madinah, the people came out with great joy to welcome the Prophet ﷺ. The first thing he helped build was a masjid, Masjid Quba, and then the Prophet's Masjid in Madinah."
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "icon": "🤲",
+    "t": "<strong>Allah is always with us.</strong> When you feel scared, remember \"Allah is with us\"."
+   },
+   {
+    "icon": "🤝",
+    "t": "<strong>Be a loyal friend.</strong> Abu Bakr stayed with the Prophet ﷺ in danger."
+   },
+   {
+    "icon": "🕌",
+    "t": "<strong>Put Allah first.</strong> In their new home, the first thing they built was a masjid."
+   }
+  ],
+  "ar": {
+   "titleAr": "قصة الهجرة: إن الله معنا",
+   "summaryEn": "Prophet Muhammad ﷺ and Abu Bakr hid in the cave of Thawr on the way to Madinah, trusting that Allah was with them.",
+   "storyAr": [
+    "هاجر النبي ﷺ مع صاحبه أبي بكر من مكة إلى المدينة.",
+    "اختبآ في غار ثور، ووصل المشركون إلى باب الغار.",
+    "فقال النبي ﷺ لصاحبه: لا تحزن إن الله معنا، فحفظهما الله ووصلا إلى المدينة."
+   ],
+   "lessonAr": "نتعلم التوكل على الله، وأن الله مع عباده المؤمنين."
+  }
+ }
+]
